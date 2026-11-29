@@ -37,7 +37,7 @@ sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from audit_fermi import load_raw, question_hash, split_answer  # noqa: E402
-from vmc.backends import make_backend  # noqa: E402
+from vmc.backends import BudgetExceeded, make_backend  # noqa: E402
 from vmc.elicit import decomposed, direct_point, direct_quantiles, pool_grids  # noqa: E402
 from vmc.prompts import PROMPT_VERSION  # noqa: E402
 from vmc.recalibrate import GRID  # noqa: E402
@@ -174,10 +174,16 @@ def main():
     ap.add_argument("--k", type=int, default=5)
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--holdout", default=None, help="JSON list of {question, answer, unit} written after the model cutoff")
+    ap.add_argument("--max-cost-usd", type=float, default=None, help="stop once the calls in the cache have cost this much")
+    ap.add_argument("--price-in", type=float, default=2.0, help="USD per million input tokens, for --max-cost-usd")
+    ap.add_argument("--price-out", type=float, default=10.0, help="USD per million output tokens, for --max-cost-usd")
     a = ap.parse_args()
     items = load_items(a.fermi_dir, a.frozen, a.audit, a.holdout)
-    be = make_backend(a.backend, a.cache)
-    run(items, be, a.k, a.workers, a.out, frozen_path=a.frozen)
+    be = make_backend(a.backend, a.cache, a.max_cost_usd, a.price_in, a.price_out)
+    try:
+        run(items, be, a.k, a.workers, a.out, frozen_path=a.frozen)
+    except BudgetExceeded as e:
+        raise SystemExit(f"stopped: {e}. The replies so far are in the cache, and a rerun continues from there.")
     print(f"done: {len(items)} items, cache hits={getattr(be, 'hits', '?')} misses={getattr(be, 'misses', '?')}",
           file=sys.stderr)
 

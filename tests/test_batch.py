@@ -286,6 +286,27 @@ def test_pilot_projection_scales_cost_per_question_and_halves_it_for_batch():
     assert [i["id"] for i in PL.pilot_items([1, 2])] == ["pilot:1", "pilot:2"] and len(PL.pilot_items()) == 3
 
 
+def test_spending_limit_stops_the_run_and_counts_what_the_cache_already_holds(tmp_path):
+    class Paid:  # every call costs 2 USD at the prices below
+        name, calls = "paid", 0
+
+        def complete_with_meta(self, system, prompt, temperature, sample_index=0):
+            Paid.calls += 1
+            return f"reply to {prompt}", {"input_tokens": 500_000, "output_tokens": 100_000}
+
+    be = B.with_budget(Paid(), tmp_path / "c.jsonl", max_usd=5.0, price_in=2.0, price_out=10.0)
+    assert [be.complete("s", p, 0.0) for p in ("a", "b", "c")] == ["reply to a", "reply to b", "reply to c"]   # 2, 4, 6 USD
+    with pytest.raises(B.BudgetExceeded, match="limit is \\$5.00"):
+        be.complete("s", "d", 0.0)
+    assert Paid.calls == 3 and be.complete("s", "a", 0.0) == "reply to a"   # the fourth was never sent; cached replies stay free
+    again = B.with_budget(Paid(), tmp_path / "c.jsonl", max_usd=5.0, price_in=2.0, price_out=10.0)
+    assert again.inner.spent == pytest.approx(6.0) and again.key("s", "a", 0.0, 0) == CachedBackend(Paid(), tmp_path / "x").key("s", "a", 0.0, 0)
+    with pytest.raises(B.BudgetExceeded):                                # a restart does not start a new allowance
+        again.complete("s", "d", 0.0)
+    roomy = B.with_budget(Paid(), tmp_path / "c.jsonl", max_usd=7.0, price_in=2.0, price_out=10.0)
+    assert roomy.complete("s", "d", 0.0) == "reply to d" and Paid.calls == 4
+
+
 def test_key_comes_from_its_own_variable_and_a_spend_cap_is_not_waited_out(monkeypatch):
     anthropic = pytest.importorskip("anthropic")
     import httpx2

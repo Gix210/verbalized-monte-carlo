@@ -8,7 +8,7 @@ This repo treats VMC as a hypothesis to test rather than a product to ship. The 
 
 | part | state |
 |---|---|
-| Core library (distributions, safe formulas, copula, Sobol QMC, sensitivity, scoring, recalibration, cached backends) | built; 156 tests pass |
+| Core library (distributions, safe formulas, copula, Sobol QMC, sensitivity, scoring, recalibration, cached backends) | built; 157 tests pass |
 | Independent review of code, maths and design | done 2026-11-29; 29 findings, all addressed before any forecast (`docs/REVIEW.md`) |
 | Audit of the dataset's answer key | done in two stages; 436 of 867 items kept (`docs/LABEL_AUDIT.md`) |
 | Preregistered eval harness (9 methods, 8 contrasts) | built; plan amended before data collection (`eval/PREREGISTRATION.md`) |

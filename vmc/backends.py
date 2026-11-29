@@ -337,6 +337,54 @@ class PendingCollector:
         return ""
 
 
+class BudgetExceeded(RuntimeError):
+    """The spending limit of a run was reached; nothing more was sent."""
+
+
+class BudgetGuard:
+    """Stops a run once its paid calls have cost more than a limit. It sits
+    between the cache and the live backend, so replies served from the cache
+    are free and do not count. Calls already on their way when the limit is
+    reached still finish: at most one per worker."""
+
+    def __init__(self, inner, max_usd: float, price_in: float, price_out: float, spent: float = 0.0):
+        self.inner, self.max_usd, self.price_in, self.price_out, self.spent = inner, max_usd, price_in, price_out, spent
+        self.name = inner.name
+        self.config_key = getattr(inner, "config_key", "")
+        self.temperature_supported = getattr(inner, "temperature_supported", None)
+        self._lock = threading.Lock()
+
+    def cost(self, input_tokens, output_tokens) -> float:
+        return (input_tokens or 0) / 1e6 * self.price_in + (output_tokens or 0) / 1e6 * self.price_out
+
+    def complete_with_meta(self, system, prompt, temperature, sample_index=0):
+        with self._lock:
+            if self.spent >= self.max_usd:
+                raise BudgetExceeded(f"the run has cost ${self.spent:.2f} and the limit is ${self.max_usd:.2f}; "
+                                     "nothing more was sent")
+        if hasattr(self.inner, "complete_with_meta"):
+            text, meta = self.inner.complete_with_meta(system, prompt, temperature, sample_index)
+        else:
+            text, meta = self.inner.complete(system, prompt, temperature, sample_index), {}
+        with self._lock:
+            self.spent += self.cost(meta.get("input_tokens"), meta.get("output_tokens"))
+        return text, meta
+
+    def complete(self, system, prompt, temperature, sample_index=0):
+        return self.complete_with_meta(system, prompt, temperature, sample_index)[0]
+
+
+def with_budget(inner, cache, max_usd: float, price_in: float, price_out: float) -> CachedBackend:
+    """A cached backend that refuses to spend more than `max_usd` in total.
+    What the cache file already holds counts toward the limit, so a run that
+    is stopped and started again keeps counting where it left off."""
+    guard = BudgetGuard(inner, max_usd, price_in, price_out)
+    cached = CachedBackend(guard, cache)
+    use = cached.usage()
+    guard.spent = guard.cost(use["input_tokens"], use["output_tokens"])
+    return cached
+
+
 class ScriptedBackend:
     """Test double: returns responses from a function of (prompt, sample_index)."""
 
@@ -347,14 +395,20 @@ class ScriptedBackend:
         return self.fn(prompt, sample_index)
 
 
-def make_backend(spec: str, cache: str | None) -> Backend:
+def make_backend(spec: str, cache: str | None, max_usd: float | None = None,
+                 price_in: float = 2.0, price_out: float = 10.0) -> Backend:
     """spec: 'anthropic:<model>', 'openai:<model>', 'replay' or 'replay:<name>'.
     'replay' makes no API call; the backend name and request settings are read
-    from the cache file."""
+    from the cache file. With `max_usd` the run stops once the calls in the
+    cache file have cost that much (prices in USD per million tokens)."""
     provider, _, model = spec.partition(":")
     if provider == "replay":
         if not cache:
             raise ValueError("replay needs a cache file")
         return CachedBackend(None, cache, name=model or None)
     inner = {"anthropic": AnthropicBackend, "openai": OpenAIBackend}[provider](model)
+    if max_usd is not None:
+        if not cache:
+            raise ValueError("a spending limit needs a cache file")
+        return with_budget(inner, cache, max_usd, price_in, price_out)
     return CachedBackend(inner, cache) if cache else inner
