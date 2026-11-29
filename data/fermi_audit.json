@@ -1,0 +1,8691 @@
+[
+ {
+  "id": "train:0",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0157,
+  "unit": "in**2",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:1",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "s",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:2",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:3",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:4",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0023,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:5",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "min",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:6",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "g",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:7",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "N",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:8",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0173,
+  "unit": "atm",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:9",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:10",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0012,
+  "unit": "cal",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:11",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "g",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:12",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.001,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:13",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:14",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "miles**2",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:15",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0018,
+  "unit": "cm",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:16",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:17",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:18",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "mi**3",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:19",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:20",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:21",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "s",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:22",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "cm**3",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:23",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0001,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:24",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "m**3",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:25",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "atm",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:26",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:27",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:28",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:29",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0002,
+  "unit": "",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:30",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:31",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "miles",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:32",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0035,
+  "unit": "g",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:33",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "miles**2",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:34",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0021,
+  "unit": "kg",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:35",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:36",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cal",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:37",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:38",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:39",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "m**3",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:40",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0067,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:41",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:42",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:43",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "acres",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:44",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0004,
+  "unit": "cm**2",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:45",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "days",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:46",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "BTU*hour**-1",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:47",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0013,
+  "unit": "kg*km*s**-2",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:48",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0007,
+  "unit": "m",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:49",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:50",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:51",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0013,
+  "unit": "pounds",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:52",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "Ah",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:53",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "ton",
+  "n_facts": 5,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:54",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "uncompilable",
+  "log10_ratio": null,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable",
+  "error": "DimensionalityError: Cannot convert from 'dimensionless' (dimensionless) to 'USD' ([currency])"
+ },
+ {
+  "id": "train:55",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "W",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:56",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "mi**3",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:57",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "days",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:58",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "m",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:59",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.013,
+  "unit": "ton",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:60",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0001,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:61",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0011,
+  "unit": "ft**3",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:62",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "m",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:63",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0006,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:64",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "uncompilable",
+  "log10_ratio": null,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable",
+  "error": "DimensionalityError: Cannot convert from 'dimensionless' (dimensionless) to 'USD' ([currency])"
+ },
+ {
+  "id": "train:65",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "GHz",
+  "n_facts": 1,
+  "kind": "lookup"
+ },
+ {
+  "id": "train:66",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:67",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "g",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:68",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "ton",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:69",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cm",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:70",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0049,
+  "unit": "kg",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:71",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "kg",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:72",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cal",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:73",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "kg",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:74",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "J",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:75",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0001,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:76",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:77",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "L",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:78",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "kg",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:79",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0065,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:80",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0345,
+  "unit": "J",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:81",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "L",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:82",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0015,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:83",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0152,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:84",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "hours",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:85",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:86",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0002,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:87",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0004,
+  "unit": "",
+  "n_facts": 5,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:88",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "bits*s**-1",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:89",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "ft",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:90",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0039,
+  "unit": "pounds",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:91",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "m",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:92",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:93",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0002,
+  "unit": "W*s**-1",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:94",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "bytes",
+  "n_facts": 1,
+  "kind": "lookup"
+ },
+ {
+  "id": "train:95",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:96",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0389,
+  "unit": "km",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:97",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0107,
+  "unit": "m",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:98",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:99",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 5,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:100",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:101",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0055,
+  "unit": "km",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:102",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:103",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:104",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "L",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:105",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0044,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:106",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "ft**2",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:107",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:108",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:109",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "gal",
+  "n_facts": 1,
+  "kind": "lookup"
+ },
+ {
+  "id": "train:110",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "hours",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:111",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0115,
+  "unit": "days",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:112",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0004,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:113",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cm**3",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:114",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:115",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "m**3",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:116",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0004,
+  "unit": "in ** 2",
+  "n_facts": 6,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:117",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "J",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:118",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "hp",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:119",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:120",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "bytes",
+  "n_facts": 1,
+  "kind": "lookup"
+ },
+ {
+  "id": "train:121",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "km",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:122",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:123",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:124",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:125",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "days",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:126",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "min",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:127",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:128",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "pounds",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:129",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:130",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:131",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "mi",
+  "n_facts": 1,
+  "kind": "lookup"
+ },
+ {
+  "id": "train:132",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:133",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "km",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:134",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0004,
+  "unit": "m*s**-1",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:135",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "L",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:136",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0028,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:137",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:138",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "ft",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:139",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0672,
+  "unit": "ft**3",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:140",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:141",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0015,
+  "unit": "m**3",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:142",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:143",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0177,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:144",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0846,
+  "unit": "gal",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:145",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "min",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:146",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:147",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:148",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:149",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "uncompilable",
+  "log10_ratio": null,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable",
+  "error": "DimensionalityError: Cannot convert from 'dimensionless' (dimensionless) to 'USD' ([currency])"
+ },
+ {
+  "id": "train:150",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:151",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:152",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:153",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "gal",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:154",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0142,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:155",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0002,
+  "unit": "kg*meters**2*s** -1",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:156",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:157",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "kg",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:158",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:159",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "liters",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:160",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0158,
+  "unit": "kg*m*s**-2",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:161",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0016,
+  "unit": "kg*m*s**-2",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:162",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:163",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0017,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:164",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "kB",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:165",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "nonpositive",
+  "log10_ratio": null,
+  "unit": "mi",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:166",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0076,
+  "unit": "m*s**-1",
+  "n_facts": 5,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:167",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:168",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "g*m*s**-2",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:169",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:170",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:171",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0001,
+  "unit": "m",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:172",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cm",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:173",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0024,
+  "unit": "tons",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:174",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:175",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:176",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:177",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:178",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "km",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:179",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:180",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0028,
+  "unit": "days",
+  "n_facts": 5,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:181",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.007,
+  "unit": "cm",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:182",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:183",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "km",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "train:184",
+  "source_split": "train",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:0",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0016,
+  "unit": "km",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:1",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "L",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:2",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.011,
+  "unit": "cm",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:3",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cm**3",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:4",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:5",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0006,
+  "unit": "years",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:6",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:7",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:8",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "g",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:9",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:10",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0004,
+  "unit": "cm**2",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:11",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0133,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:12",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "L",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:13",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:14",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "miles**3",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:15",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0152,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:16",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.001,
+  "unit": "cm",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:17",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0001,
+  "unit": "grams",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:18",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:19",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0029,
+  "unit": "kg",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:20",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:21",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "miles",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:22",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0287,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:23",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "m**3",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:24",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "kg",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:25",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:26",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:27",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:28",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "kg",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:29",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "km",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:30",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:31",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:32",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:33",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "uncompilable",
+  "log10_ratio": null,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable",
+  "error": "DimensionalityError: Cannot convert from 'dimensionless' (dimensionless) to 'USD' ([currency])"
+ },
+ {
+  "id": "val:34",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.058,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:35",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:36",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "lbs",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:37",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "ft",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:38",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0011,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:39",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:40",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:41",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:42",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "m",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:43",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0028,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:44",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "km**3",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:45",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0111,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:46",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:47",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:48",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:49",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:50",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0044,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:51",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0127,
+  "unit": "km",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:52",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0028,
+  "unit": "days",
+  "n_facts": 5,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:53",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:54",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "hours",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:55",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0049,
+  "unit": "kg",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:56",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "miles",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:57",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:58",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:59",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "kg",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:60",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0458,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:61",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:62",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:63",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "g*cm**-3",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:64",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "km**3",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:65",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cal",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:66",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:67",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0067,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:68",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:69",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0607,
+  "unit": "hours",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:70",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:71",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0026,
+  "unit": "g*cm**-3",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:72",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "hours",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:73",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "inconsistent",
+  "log10_ratio": -2.0031,
+  "unit": "%",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:74",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:75",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:76",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0267,
+  "unit": "gallons",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:77",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:78",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:79",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0003,
+  "unit": "cm",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:80",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:81",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "m**3",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:82",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0004,
+  "unit": "in ** 2",
+  "n_facts": 6,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:83",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "cal",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:84",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "min",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:85",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0624,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:86",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "hours",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:87",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:88",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:89",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0098,
+  "unit": "years",
+  "n_facts": 5,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:90",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:91",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:92",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "miles",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:93",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0026,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:94",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0002,
+  "unit": "",
+  "n_facts": 6,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:95",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:96",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:97",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0003,
+  "unit": "cm",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:98",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "uncompilable",
+  "log10_ratio": null,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable",
+  "error": "DimensionalityError: Cannot convert from 'dimensionless' (dimensionless) to 'USD' ([currency])"
+ },
+ {
+  "id": "val:99",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:100",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0082,
+  "unit": "m*hour**-1",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:101",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "J",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:102",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:103",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0014,
+  "unit": "in",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:104",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "yard**2",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:105",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:106",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:107",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0004,
+  "unit": "kg",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:108",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0177,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:109",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0017,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:110",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cm**3",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:111",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0001,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:112",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.001,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:113",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:114",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "miles",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:115",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0065,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:116",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:117",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "min",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:118",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "kg",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:119",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:120",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.2514,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:121",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0052,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:122",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "hp",
+  "n_facts": 1,
+  "kind": "lookup"
+ },
+ {
+  "id": "val:123",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "val:124",
+  "source_split": "val",
+  "frozen_split": "calibration",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "atm",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:0",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0067,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:1",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0034,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:2",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "L",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:3",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0935,
+  "unit": "N",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:4",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:5",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cal",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:6",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:7",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0221,
+  "unit": "kg",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:8",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 1,
+  "kind": "lookup"
+ },
+ {
+  "id": "test:9",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0792,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:10",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "gal",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:11",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.002,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:12",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0005,
+  "unit": "hour",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:13",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "s",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:14",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "kg",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:15",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0287,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:16",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.03,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:17",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0052,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:18",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "m**3",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:19",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:20",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "kg",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:21",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0014,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:22",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "hour",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:23",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "g",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:24",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "uncompilable",
+  "log10_ratio": null,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable",
+  "error": "DimensionalityError: Cannot convert from 'dimensionless' (dimensionless) to 'USD' ([currency])"
+ },
+ {
+  "id": "test:25",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0004,
+  "unit": "kg",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:26",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:27",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "inch**2",
+  "n_facts": 5,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:28",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:29",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.001,
+  "unit": "cm",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:30",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "kg",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:31",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0003,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:32",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "uncompilable",
+  "log10_ratio": null,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable",
+  "error": "DimensionalityError: Cannot convert from 'dimensionless' (dimensionless) to 'USD' ([currency])"
+ },
+ {
+  "id": "test:33",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "km",
+  "n_facts": 1,
+  "kind": "lookup"
+ },
+ {
+  "id": "test:34",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:35",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "ft",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:36",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "L",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:37",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:38",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "L",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:39",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "degree C",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:40",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "min",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:41",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0003,
+  "unit": "",
+  "n_facts": 7,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:42",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cm",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:43",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0029,
+  "unit": "kg",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:44",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0275,
+  "unit": "km",
+  "n_facts": 5,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:45",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0015,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:46",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0003,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:47",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:48",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "W",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:49",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "kg*m*s**-2",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:50",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0004,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:51",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "g",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:52",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:53",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "M",
+  "n_facts": 1,
+  "kind": "lookup"
+ },
+ {
+  "id": "test:54",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0003,
+  "unit": "cm",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:55",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:56",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0098,
+  "unit": "cm",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:57",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "km**3",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:58",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cm",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:59",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "L",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:60",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "uncompilable",
+  "log10_ratio": null,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable",
+  "error": "DimensionalityError: Cannot convert from 'dimensionless' (dimensionless) to 'USD' ([currency])"
+ },
+ {
+  "id": "test:61",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0004,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:62",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0347,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:63",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:64",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:65",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0199,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:66",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:67",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:68",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "cm",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:69",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "cm**3",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:70",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:71",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:72",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "min",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:73",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "N",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:74",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0029,
+  "unit": "min",
+  "n_facts": 6,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:75",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0044,
+  "unit": "J",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:76",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "uncompilable",
+  "log10_ratio": null,
+  "unit": "km ** 2 * person ** -1",
+  "n_facts": 2,
+  "kind": "decomposable",
+  "error": "DimensionalityError: Cannot convert from 'kilometer ** 2 / people' ([length] ** 2 / [people]) to 'kilometer ** 2 / person' ([length] ** 2 / ["
+ },
+ {
+  "id": "test:77",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0001,
+  "unit": "ft.",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:78",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "miles ** 3",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:79",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:80",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "years",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:81",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "g",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:82",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:83",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:84",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "uncompilable",
+  "log10_ratio": null,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable",
+  "error": "DimensionalityError: Cannot convert from 'dimensionless' (dimensionless) to 'USD' ([currency])"
+ },
+ {
+  "id": "test:85",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0004,
+  "unit": "m*s**-2",
+  "n_facts": 5,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:86",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "degree",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:87",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "hours",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:88",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "kg",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:89",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:90",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "m",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:91",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "in ** 2",
+  "n_facts": 5,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:92",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:93",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "g",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:94",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:95",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0008,
+  "unit": "km",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:96",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0009,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:97",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "g",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:98",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:99",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:100",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "s**-1",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:101",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cm**3",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:102",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:103",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:104",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0001,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:105",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0004,
+  "unit": "acres",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:106",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "km**2",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:107",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:108",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "ft**2",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:109",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "kg*km**2*hour**-2",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:110",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "cm**3",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:111",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0011,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:112",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:113",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:114",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "years",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:115",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "kelvin",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:116",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0039,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:117",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cm**2",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:118",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:119",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "kg",
+  "n_facts": 1,
+  "kind": "lookup"
+ },
+ {
+  "id": "test:120",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0015,
+  "unit": "ton",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:121",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "km**2",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:122",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "miles*hour**-1",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:123",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cm**3",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:124",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:125",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:126",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:127",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:128",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:129",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0075,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:130",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0001,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:131",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0073,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:132",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "years",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:133",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0001,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:134",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:135",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0003,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:136",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "g",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:137",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0003,
+  "unit": "cm",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:138",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "kg*m**-3",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:139",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0002,
+  "unit": "h",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:140",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "gal*yard ** -2",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:141",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "mi",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:142",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0122,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:143",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0003,
+  "unit": "kg",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:144",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0028,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:145",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:146",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0001,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:147",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:148",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "km",
+  "n_facts": 1,
+  "kind": "lookup"
+ },
+ {
+  "id": "test:149",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0141,
+  "unit": "",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:150",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:151",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:152",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "m*s**-1",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:153",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0061,
+  "unit": "g",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:154",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "kg",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:155",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:156",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:157",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:158",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "N",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:159",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "min",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:160",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cm**3",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:161",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0624,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:162",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "m*s**-1",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:163",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:164",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "seconds",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:165",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "kg",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:166",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:167",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:168",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:169",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:170",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "ft**2",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:171",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "tons",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:172",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "pounds",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:173",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "kg",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:174",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "kg",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:175",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0001,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:176",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "hours",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:177",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "km**2",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:178",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0003,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:179",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:180",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0016,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:181",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cm**3",
+  "n_facts": 5,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:182",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0133,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:183",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:184",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:185",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "km",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:186",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "lb",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:187",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 1,
+  "kind": "lookup"
+ },
+ {
+  "id": "test:188",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:189",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:190",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "meters",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:191",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "pounds",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:192",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "g",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:193",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "L",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:194",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0013,
+  "unit": "kWh*m**-2",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:195",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:196",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cm**3",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:197",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "Wh",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:198",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0002,
+  "unit": "",
+  "n_facts": 6,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:199",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "uncompilable",
+  "log10_ratio": null,
+  "unit": "pound**-1",
+  "n_facts": 2,
+  "kind": "decomposable",
+  "error": "DimensionalityError: Cannot convert from 'USD ** 2 / pound' ([currency] ** 2 / [mass]) to 'USD / pound' ([currency] / [mass])"
+ },
+ {
+  "id": "test:200",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:201",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "miles",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:202",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:203",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "kg",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:204",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "inconsistent",
+  "log10_ratio": -2.0031,
+  "unit": "%",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:205",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:206",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "tons",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:207",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "people * km ** -2",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:208",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "hours",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:209",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "person * mi ** -2",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:210",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "hours",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:211",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:212",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "kg",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:213",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cm**3",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:214",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:215",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:216",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "lbs",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:217",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "km**3",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:218",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "miles",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:219",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:220",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:221",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "g",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:222",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:223",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "kg*m**2*s**-1",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:224",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:225",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "in",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:226",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cm",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:227",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:228",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "L",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:229",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "J",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:230",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0019,
+  "unit": "kg*meter*s**-2",
+  "n_facts": 5,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:231",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0235,
+  "unit": "km**2",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:232",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0098,
+  "unit": "years",
+  "n_facts": 5,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:233",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "mi**-1",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:234",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:235",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0006,
+  "unit": "years",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:236",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:237",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "ft",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:238",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "hertz",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:239",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:240",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "gal",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:241",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:242",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:243",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:244",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:245",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:246",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0001,
+  "unit": "N",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:247",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "L**-1",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:248",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "pounds",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:249",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:250",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "g",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:251",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:252",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "GB",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:253",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:254",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0098,
+  "unit": "kg",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:255",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0111,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:256",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "min",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:257",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:258",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "J",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:259",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:260",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0001,
+  "unit": "",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:261",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0004,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:262",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:263",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "g",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:264",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "days",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:265",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.2218,
+  "unit": "Wh",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:266",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:267",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:268",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:269",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "g*cm**-3",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:270",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:271",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0004,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:272",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "years",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:273",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "inconsistent",
+  "log10_ratio": -2.0177,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:274",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0001,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:275",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:276",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0066,
+  "unit": "m**3",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:277",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 1,
+  "kind": "lookup"
+ },
+ {
+  "id": "test:278",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:279",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "days",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:280",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.008,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:281",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:282",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:283",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:284",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cal",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:285",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "g",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:286",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0041,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:287",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:288",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:289",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cm**3",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:290",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "m**3",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:291",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:292",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:293",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:294",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:295",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "ly**-3",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:296",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "kg",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:297",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0044,
+  "unit": "cm ** 2 * kilobyte ** -1",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:298",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "W",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:299",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "uncompilable",
+  "log10_ratio": null,
+  "unit": "person * kilometre **-2",
+  "n_facts": 2,
+  "kind": "decomposable",
+  "error": "DimensionalityError: Cannot convert from 'people / kilometer ** 2' ([people] / [length] ** 2) to 'person / kilometer ** 2' ([person] / [lengt"
+ },
+ {
+  "id": "test:300",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:301",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:302",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:303",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0096,
+  "unit": "km",
+  "n_facts": 5,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:304",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "km",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:305",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:306",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "W",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:307",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "s**-1",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:308",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0056,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:309",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:310",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "min",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:311",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0092,
+  "unit": "kg",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:312",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0012,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:313",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:314",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:315",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:316",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "J",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:317",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0005,
+  "unit": "miles ** 2",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:318",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cm**2",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:319",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "N",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:320",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "mi**3",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:321",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:322",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "calories",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:323",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "pounds",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:324",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "miles",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:325",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0006,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:326",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "km",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:327",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:328",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0032,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:329",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "hour**-1",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:330",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "km",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:331",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:332",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:333",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:334",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cm",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:335",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0113,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:336",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:337",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "km**-2",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:338",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0275,
+  "unit": "years",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:339",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:340",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:341",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:342",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0099,
+  "unit": "m",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:343",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "km",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:344",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0004,
+  "unit": "g",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:345",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "uncompilable",
+  "log10_ratio": null,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable",
+  "error": "DimensionalityError: Cannot convert from 'dimensionless' (dimensionless) to 'USD' ([currency])"
+ },
+ {
+  "id": "test:346",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0002,
+  "unit": "kg",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:347",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0073,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:348",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "MB",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:349",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:350",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "hours",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:351",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "W",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:352",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "years",
+  "n_facts": 1,
+  "kind": "lookup"
+ },
+ {
+  "id": "test:353",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "uncompilable",
+  "log10_ratio": null,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable",
+  "error": "DimensionalityError: Cannot convert from 'dimensionless' (dimensionless) to 'USD' ([currency])"
+ },
+ {
+  "id": "test:354",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "min",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:355",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "uncompilable",
+  "log10_ratio": null,
+  "unit": "g",
+  "n_facts": 3,
+  "kind": "decomposable",
+  "error": "DimensionalityError: Cannot convert from 'gm' ([gm]) to 'gram' ([mass])"
+ },
+ {
+  "id": "test:356",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "gal",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:357",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0001,
+  "unit": "gal",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:358",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:359",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:360",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0004,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:361",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:362",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "hours",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:363",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0212,
+  "unit": "years",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:364",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "degree C",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:365",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:366",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0082,
+  "unit": "m*hour**-1",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:367",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:368",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:369",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0785,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:370",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0044,
+  "unit": "years",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:371",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0012,
+  "unit": "years",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:372",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0374,
+  "unit": "years",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:373",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.029,
+  "unit": "m**2",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:374",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:375",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "kg",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:376",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "kg",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:377",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:378",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:379",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:380",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "inconsistent",
+  "log10_ratio": -1.9946,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:381",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:382",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.2514,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:383",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "degree",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:384",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:385",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0044,
+  "unit": "J",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:386",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "cm",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:387",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "kg*m*s**-2",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:388",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:389",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:390",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:391",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "ft**2",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:392",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:393",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "meters**2",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:394",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "km",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:395",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:396",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:397",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:398",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:399",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0013,
+  "unit": "g",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:400",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "years",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:401",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:402",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:403",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:404",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0012,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:405",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "miles**3",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:406",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0002,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:407",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "m",
+  "n_facts": 1,
+  "kind": "lookup"
+ },
+ {
+  "id": "test:408",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "dB",
+  "n_facts": 1,
+  "kind": "lookup"
+ },
+ {
+  "id": "test:409",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "min",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:410",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0001,
+  "unit": "kg*m**2*s**-2",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:411",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 5,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:412",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:413",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0011,
+  "unit": "m** 3",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:414",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0106,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:415",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:416",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "uncompilable",
+  "log10_ratio": null,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable",
+  "error": "DimensionalityError: Cannot convert from 'dimensionless' (dimensionless) to 'USD' ([currency])"
+ },
+ {
+  "id": "test:417",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "km*s**-1",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:418",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:419",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:420",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0016,
+  "unit": "km",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:421",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0012,
+  "unit": "m",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:422",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:423",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "yard**2",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:424",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0004,
+  "unit": "g",
+  "n_facts": 6,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:425",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0069,
+  "unit": "bytes",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:426",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "L",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:427",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0003,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:428",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "inconsistent",
+  "log10_ratio": -2.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:429",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "m",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:430",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:431",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0002,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:432",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cal",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:433",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0483,
+  "unit": "kg",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:434",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:435",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "uncompilable",
+  "log10_ratio": null,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable",
+  "error": "DimensionalityError: Cannot convert from 'dimensionless' (dimensionless) to 'USD' ([currency])"
+ },
+ {
+  "id": "test:436",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cm**2",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:437",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0005,
+  "unit": "m**2*kg*s**-2",
+  "n_facts": 5,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:438",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:439",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0023,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:440",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:441",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0068,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:442",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:443",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:444",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0127,
+  "unit": "km",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:445",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:446",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "m**3",
+  "n_facts": 1,
+  "kind": "lookup"
+ },
+ {
+  "id": "test:447",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "days",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:448",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0137,
+  "unit": "ft**2",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:449",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0033,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:450",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:451",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:452",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0002,
+  "unit": "years",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:453",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.029,
+  "unit": "pounds",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:454",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "m",
+  "n_facts": 1,
+  "kind": "lookup"
+ },
+ {
+  "id": "test:455",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:456",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0025,
+  "unit": "BTU",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:457",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:458",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "L",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:459",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0028,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:460",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0017,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:461",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0065,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:462",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0267,
+  "unit": "gallons",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:463",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0039,
+  "unit": "km",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:464",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "km",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:465",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:466",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "m**2",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:467",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "m*s**-1",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:468",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0041,
+  "unit": "cm",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:469",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "m*s**-1",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:470",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "mi",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:471",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:472",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "sec",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:473",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0016,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:474",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "gal",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:475",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "m",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:476",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "uncompilable",
+  "log10_ratio": null,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable",
+  "error": "DimensionalityError: Cannot convert from 'dimensionless' (dimensionless) to 'USD' ([currency])"
+ },
+ {
+  "id": "test:477",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0003,
+  "unit": "cm**3",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:478",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:479",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:480",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:481",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:482",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0003,
+  "unit": "years",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:483",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:484",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "miles",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:485",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "hp",
+  "n_facts": 1,
+  "kind": "lookup"
+ },
+ {
+  "id": "test:486",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:487",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0044,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:488",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:489",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "W",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:490",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "hours",
+  "n_facts": 1,
+  "kind": "lookup"
+ },
+ {
+  "id": "test:491",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:492",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "hours",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:493",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "g",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:494",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "km",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:495",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "degree F",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:496",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:497",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:498",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:499",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "N",
+  "n_facts": 1,
+  "kind": "lookup"
+ },
+ {
+  "id": "test:500",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "meters",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:501",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:502",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "pounds",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:503",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "s",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:504",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cm",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:505",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0003,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:506",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "uncompilable",
+  "log10_ratio": null,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable",
+  "error": "DimensionalityError: Cannot convert from 'dimensionless' (dimensionless) to 'USD' ([currency])"
+ },
+ {
+  "id": "test:507",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cm**3",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:508",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "ft**2",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:509",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cm",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:510",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:511",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0147,
+  "unit": "hours",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:512",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 1,
+  "kind": "lookup"
+ },
+ {
+  "id": "test:513",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:514",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0069,
+  "unit": "kg",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:515",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cm**2",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:516",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0125,
+  "unit": "kg*km**2*year**-2",
+  "n_facts": 6,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:517",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:518",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:519",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0001,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:520",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.001,
+  "unit": "s",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:521",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "kg",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:522",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0026,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:523",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "h",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:524",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "J*m**-2",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:525",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "pounds",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:526",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:527",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "terabytes",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:528",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "W",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:529",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "hours",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:530",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "ton",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:531",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0004,
+  "unit": "km**3",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:532",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "inconsistent",
+  "log10_ratio": 2.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:533",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "g",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:534",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0002,
+  "unit": "kg*meters**2*s** -1",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:535",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0001,
+  "unit": "km",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:536",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:537",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0044,
+  "unit": "mm",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:538",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "atm",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:539",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:540",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "pounds",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:541",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "s",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:542",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0017,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:543",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0042,
+  "unit": "cm",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:544",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:545",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "horsepower",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:546",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0026,
+  "unit": "",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:547",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0,
+  "unit": "m*s**-1",
+  "n_facts": 4,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:548",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:549",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:550",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "kg",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:551",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:552",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0086,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:553",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "cm",
+  "n_facts": 3,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:554",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:555",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": -0.0026,
+  "unit": "g*cm**-3",
+  "n_facts": 2,
+  "kind": "decomposable"
+ },
+ {
+  "id": "test:556",
+  "source_split": "test",
+  "frozen_split": "test",
+  "status": "consistent",
+  "log10_ratio": 0.0,
+  "unit": "J",
+  "n_facts": 3,
+  "kind": "decomposable"
+ }
+]

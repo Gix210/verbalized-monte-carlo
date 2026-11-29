@@ -1,0 +1,14 @@
+{
+  "question": "How many piano tuners work in Chicago?",
+  "target_unit": "",
+  "formula": "population / people_per_household * share_with_piano * tunings_per_year / (tunings_per_day * workdays)",
+  "variables": [
+    {"name": "population", "unit": "people", "lower_bound": 0, "quantiles": {"5": 2.5e6, "25": 2.65e6, "50": 2.7e6, "75": 2.8e6, "95": 3.0e6}},
+    {"name": "people_per_household", "unit": "people", "lower_bound": 1, "quantiles": {"5": 2.0, "25": 2.3, "50": 2.5, "75": 2.7, "95": 3.0}},
+    {"name": "share_with_piano", "unit": "fraction", "lower_bound": 0, "quantiles": {"5": 0.01, "25": 0.03, "50": 0.05, "75": 0.08, "95": 0.15}},
+    {"name": "tunings_per_year", "unit": "1/yr", "lower_bound": 0, "quantiles": {"5": 0.2, "25": 0.5, "50": 0.8, "75": 1.0, "95": 2.0}},
+    {"name": "tunings_per_day", "unit": "1/day", "lower_bound": 0, "quantiles": {"5": 2, "25": 3, "50": 4, "75": 5, "95": 6}},
+    {"name": "workdays", "unit": "days/yr", "lower_bound": 0, "quantiles": {"5": 180, "25": 220, "50": 240, "75": 250, "95": 270}}
+  ],
+  "correlations": [{"a": "share_with_piano", "b": "tunings_per_year", "spearman": -0.3}]
+}
