@@ -7,3 +7,5 @@ build/
 .env
 # large and regenerable: scripts/synthetic_study.py rewrites them
 results/synthetic/forecasts_*.jsonl
+# raw replies as they came back; published only after scripts/redact_cache.py has checked them
+results/*.raw.jsonl

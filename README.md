@@ -8,7 +8,7 @@ This repo treats VMC as a hypothesis to test rather than a product to ship. The 
 
 | part | state |
 |---|---|
-| Core library (distributions, safe formulas, copula, Sobol QMC, sensitivity, scoring, recalibration, cached backends) | built; 157 tests pass |
+| Core library (distributions, safe formulas, copula, Sobol QMC, sensitivity, scoring, recalibration, cached backends) | built; 168 tests pass |
 | Independent review of code, maths and design | done 2026-11-29; 29 findings, all addressed before any forecast (`docs/REVIEW.md`) |
 | Audit of the dataset's answer key | done in two stages; 436 of 867 items kept (`docs/LABEL_AUDIT.md`) |
 | Preregistered eval harness (9 methods, 8 contrasts) | built; plan amended before data collection (`eval/PREREGISTRATION.md`) |
@@ -62,7 +62,7 @@ python eval/batch.py fetch  --cache results/cache_sonnet.jsonl --wait           
 python eval/run_eval.py --fermi-dir ../fermi --backend replay --cache results/cache_sonnet.jsonl --out results/forecasts_sonnet.jsonl
 ```
 
-The request bodies come from the same function as direct calls and the answers land in the same cache, so the forecasts do not depend on the route; a test checks that the two routes give identical forecast rows. The batch tool refuses to submit while an earlier batch has not been fetched, so the same requests cannot be paid for twice by accident. The cache holds replies and prompt hashes, not prompts, and the forecast file holds item ids, not questions or answers, so both can be published. The dataset itself ships without a license file and is not copied here; question text and answers are read from your own clone.
+The request bodies come from the same function as direct calls and the answers land in the same cache, so the forecasts do not depend on the route; a test checks that the two routes give identical forecast rows. The batch tool refuses to submit while an earlier batch has not been fetched, so the same requests cannot be paid for twice by accident. The cache holds replies and prompt hashes, not prompts, and the forecast file holds item ids, not questions or answers, so both can be published. One more step is needed first, because a model often restates the question before it answers: `scripts/redact_cache.py` replaces any passage that repeats six or more consecutive words of a dataset question with `[...]`. It edits only the free text around an answer and the description strings inside it, never a name, a number or a formula, and it refuses to write its output unless every reply still parses to the same answer. `scripts/compare_forecasts.py` then confirms that the forecasts rebuilt from the redacted cache equal the ones from the raw run. The dataset itself ships without a license file and is not copied here; question text and answers are read from your own clone.
 
 For a contamination-resistant check, write questions whose answers you can verify but which postdate the model's training cutoff. Put them in a JSON list of `{question, answer, unit}`, pass it with `--holdout`, and analyze it with `--split holdout`.
 
@@ -137,7 +137,7 @@ Limits of this study: the simulated forecaster is lognormal with one constant ov
 ```
 vmc/            library: quantiles, formula, sampling, model, engine, scoring, recalibrate, backends, prompts, elicit, cli
 eval/           run_eval.py, analyze.py, pilot.py, batch.py (half-price route), PREREGISTRATION.md
-scripts/        audit_fermi.py (stage 1), freeze_items.py, synthetic_study.py
+scripts/        audit_fermi.py (stage 1), freeze_items.py, synthetic_study.py, redact_cache.py, compare_forecasts.py
 tests/          analytic, hand-computed and synthetic-truth tests
 data/           fermi_audit.json, label_audit_stage2.json, frozen_items.json (ids, flags and reasons; no question text)
 results/        synthetic study reports and summary
