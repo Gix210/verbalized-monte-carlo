@@ -1,30 +1,26 @@
 {
- "power_H1": {
-  "gain=0.95, n_test=100": 0.1,
-  "gain=0.95, n_test=300": 0.175,
-  "gain=0.9, n_test=100": 0.125,
-  "gain=0.9, n_test=300": 0.3,
-  "gain=0.8, n_test=100": 0.75,
-  "gain=0.8, n_test=300": 1.0,
-  "gain=0.7, n_test=100": 0.975,
-  "gain=0.7, n_test=300": 1.0
- },
- "power_H1_reps": 40,
  "A_null": {
   "expected": "H1 null (CI covers 0). Raw cov90 well below 0.90 for both; recalibrated near 0.90. H3 = 0 exactly (no claimed correlation).",
+  "params": {
+   "gain": 1.0,
+   "c_direct": 0.5,
+   "c_factor": 0.5,
+   "rho_true": 0.3,
+   "rho_claimed": 0.0
+  },
   "contrasts": {
    "H1 primary": [
-    -0.0175,
+    -0.0034,
     [
-     -0.0546,
-     0.0199
+     -0.0379,
+     0.0323
     ]
    ],
    "H2": [
-    -0.0083,
+    0.0073,
     [
-     -0.0566,
-     0.0409
+     -0.04,
+     0.0543
     ]
    ],
    "H3": [
@@ -35,31 +31,31 @@
     ]
    ],
    "H4": [
-    0.0139,
+    0.0058,
     [
-     0.0056,
-     0.0222
+     0.0013,
+     0.0104
     ]
    ],
    "H5": [
-    -0.0107,
+    -0.0003,
     [
-     -0.0509,
-     0.0298
+     -0.0359,
+     0.0361
     ]
    ],
    "H6": [
-    -0.0002,
+    -0.0,
     [
-     -0.0004,
-     0.0
+     -0.0002,
+     0.0001
     ]
    ],
    "S1": [
-    -0.0967,
+    -0.1288,
     [
-     -0.1733,
-     -0.0233
+     -0.2025,
+     -0.0552
     ]
    ],
    "S2": [
@@ -70,31 +66,88 @@
     ]
    ]
   },
+  "h1_verdict": "no difference detected",
+  "h1_robust": true,
+  "h1_readings": {
+   "all items (primary)": [
+    -0.0034,
+    [
+     -0.0379,
+     0.0323
+    ],
+    326,
+    "no difference detected"
+   ],
+   "items where both methods answered": [
+    -0.0034,
+    [
+     -0.0379,
+     0.0323
+    ],
+    326,
+    "no difference detected"
+   ],
+   "complete case (rule as first registered)": [
+    -0.0034,
+    [
+     -0.0379,
+     0.0323
+    ],
+    326,
+    "no difference detected"
+   ],
+   "piecewise tails on both sides": [
+    -0.0034,
+    [
+     -0.038,
+     0.0322
+    ],
+    326,
+    "no difference detected"
+   ],
+   "without suspect labels": [
+    -0.0001,
+    [
+     -0.0406,
+     0.0406
+    ],
+    262,
+    "no difference detected"
+   ]
+  },
+  "failure_rate_vmc": 0.0,
   "cov90_raw": {
-   "dq": 0.613,
-   "vmc": 0.517,
-   "vmc_ind": 0.517
+   "dq": 0.629,
+   "vmc": 0.5,
+   "vmc_ind": 0.5
   },
   "cov90_recal": {
-   "dq": 0.907,
-   "vmc": 0.943
+   "dq": 0.923,
+   "vmc": 0.908
   }
  },
  "B_vmc_more_accurate": {
   "expected": "H1 negative (VMC better) with CI excluding 0.",
+  "params": {
+   "gain": 0.7,
+   "c_direct": 0.5,
+   "c_factor": 0.5,
+   "rho_true": 0.3,
+   "rho_claimed": 0.0
+  },
   "contrasts": {
    "H1 primary": [
-    -0.1153,
+    -0.1038,
     [
-     -0.1485,
-     -0.0823
+     -0.1337,
+     -0.0743
     ]
    ],
    "H2": [
-    -0.1173,
+    -0.1002,
     [
-     -0.1596,
-     -0.0749
+     -0.1411,
+     -0.0603
     ]
    ],
    "H3": [
@@ -105,31 +158,31 @@
     ]
    ],
    "H4": [
-    0.015,
+    0.0074,
     [
-     0.0072,
-     0.0229
+     0.0029,
+     0.012
     ]
    ],
    "H5": [
-    -0.1074,
+    -0.0991,
     [
-     -0.1433,
-     -0.0716
+     -0.1299,
+     -0.0687
     ]
    ],
    "H6": [
-    -0.0001,
+    -0.0,
     [
      -0.0002,
-     0.0
+     0.0001
     ]
    ],
    "S1": [
-    -0.0967,
+    -0.1288,
     [
-     -0.1733,
-     -0.0233
+     -0.2025,
+     -0.0552
     ]
    ],
    "S2": [
@@ -140,31 +193,88 @@
     ]
    ]
   },
+  "h1_verdict": "a better",
+  "h1_robust": true,
+  "h1_readings": {
+   "all items (primary)": [
+    -0.1038,
+    [
+     -0.1337,
+     -0.0743
+    ],
+    326,
+    "a better"
+   ],
+   "items where both methods answered": [
+    -0.1038,
+    [
+     -0.1337,
+     -0.0743
+    ],
+    326,
+    "a better"
+   ],
+   "complete case (rule as first registered)": [
+    -0.1038,
+    [
+     -0.1337,
+     -0.0743
+    ],
+    326,
+    "a better"
+   ],
+   "piecewise tails on both sides": [
+    -0.1039,
+    [
+     -0.1338,
+     -0.0743
+    ],
+    326,
+    "a better"
+   ],
+   "without suspect labels": [
+    -0.0968,
+    [
+     -0.1314,
+     -0.0631
+    ],
+    262,
+    "a better"
+   ]
+  },
+  "failure_rate_vmc": 0.0,
   "cov90_raw": {
-   "dq": 0.613,
-   "vmc": 0.517,
-   "vmc_ind": 0.517
+   "dq": 0.629,
+   "vmc": 0.5,
+   "vmc_ind": 0.5
   },
   "cov90_recal": {
-   "dq": 0.907,
-   "vmc": 0.943
+   "dq": 0.923,
+   "vmc": 0.908
   }
  },
  "C_tunnel_only": {
-  "expected": "H2 (raw) negative: VMC better before recalibration only because it is less overconfident. H1 (recalibrated) near 0. H6 recalibrated near 0 (same medians, only spread differs).",
+  "expected": "S1 positive: VMC's raw 90% coverage is far above direct's, only because it states a wider spread. H2 (raw CRPS) leans negative for the same reason. H1 (recalibrated) near 0: the advantage is gone once both are recalibrated. H6 near 0 (same medians, only spread differs).",
+  "params": {
+   "gain": 1.0,
+   "c_direct": 0.35,
+   "c_factor": 0.8,
+   "rho_true": 0.3,
+   "rho_claimed": 0.0
+  },
   "contrasts": {
    "H1 primary": [
-    -0.0175,
+    -0.0028,
     [
-     -0.0546,
-     0.0201
+     -0.0375,
+     0.0328
     ]
    ],
    "H2": [
-    -0.0578,
+    -0.0392,
     [
-     -0.1056,
-     -0.0093
+     -0.0856,
+     0.0074
     ]
    ],
    "H3": [
@@ -175,31 +285,412 @@
     ]
    ],
    "H4": [
-    0.0118,
+    0.0058,
     [
-     0.004,
-     0.0197
+     0.0015,
+     0.0101
     ]
    ],
    "H5": [
-    -0.0139,
+    -0.0022,
     [
-     -0.0541,
-     0.0264
+     -0.0378,
+     0.034
     ]
    ],
    "H6": [
-    0.0002,
+    0.0001,
     [
-     0.0001,
-     0.0004
+     -0.0,
+     0.0003
     ]
    ],
    "S1": [
-    0.32,
+    0.319,
     [
-     0.2467,
-     0.39
+     0.2485,
+     0.3896
+    ]
+   ],
+   "S2": [
+    -0.0004,
+    [
+     -0.0004,
+     -0.0003
+    ]
+   ]
+  },
+  "h1_verdict": "no difference detected",
+  "h1_robust": true,
+  "h1_readings": {
+   "all items (primary)": [
+    -0.0028,
+    [
+     -0.0375,
+     0.0328
+    ],
+    326,
+    "no difference detected"
+   ],
+   "items where both methods answered": [
+    -0.0028,
+    [
+     -0.0375,
+     0.0328
+    ],
+    326,
+    "no difference detected"
+   ],
+   "complete case (rule as first registered)": [
+    -0.0028,
+    [
+     -0.0375,
+     0.0328
+    ],
+    326,
+    "no difference detected"
+   ],
+   "piecewise tails on both sides": [
+    -0.0029,
+    [
+     -0.0376,
+     0.0328
+    ],
+    326,
+    "no difference detected"
+   ],
+   "without suspect labels": [
+    0.0003,
+    [
+     -0.0403,
+     0.0409
+    ],
+    262,
+    "no difference detected"
+   ]
+  },
+  "failure_rate_vmc": 0.0,
+  "cov90_raw": {
+   "dq": 0.454,
+   "vmc": 0.773,
+   "vmc_ind": 0.773
+  },
+  "cov90_recal": {
+   "dq": 0.923,
+   "vmc": 0.908
+  }
+ },
+ "D_correlation_known": {
+  "expected": "H3 negative: honoring the true correlation widens VMC toward calibration and lowers raw CRPS.",
+  "params": {
+   "gain": 1.0,
+   "c_direct": 0.5,
+   "c_factor": 0.5,
+   "rho_true": 0.3,
+   "rho_claimed": 0.3
+  },
+  "contrasts": {
+   "H1 primary": [
+    -0.0034,
+    [
+     -0.038,
+     0.0323
+    ]
+   ],
+   "H2": [
+    -0.0066,
+    [
+     -0.0529,
+     0.0395
+    ]
+   ],
+   "H3": [
+    -0.0139,
+    [
+     -0.016,
+     -0.0119
+    ]
+   ],
+   "H4": [
+    0.0058,
+    [
+     0.0014,
+     0.0102
+    ]
+   ],
+   "H5": [
+    -0.0004,
+    [
+     -0.036,
+     0.0359
+    ]
+   ],
+   "H6": [
+    -0.0001,
+    [
+     -0.0004,
+     0.0002
+    ]
+   ],
+   "S1": [
+    -0.0123,
+    [
+     -0.0859,
+     0.0613
+    ]
+   ],
+   "S2": [
+    -0.0003,
+    [
+     -0.0004,
+     -0.0003
+    ]
+   ]
+  },
+  "h1_verdict": "no difference detected",
+  "h1_robust": true,
+  "h1_readings": {
+   "all items (primary)": [
+    -0.0034,
+    [
+     -0.038,
+     0.0323
+    ],
+    326,
+    "no difference detected"
+   ],
+   "items where both methods answered": [
+    -0.0034,
+    [
+     -0.038,
+     0.0323
+    ],
+    326,
+    "no difference detected"
+   ],
+   "complete case (rule as first registered)": [
+    -0.0034,
+    [
+     -0.038,
+     0.0323
+    ],
+    326,
+    "no difference detected"
+   ],
+   "piecewise tails on both sides": [
+    -0.0034,
+    [
+     -0.038,
+     0.0323
+    ],
+    326,
+    "no difference detected"
+   ],
+   "without suspect labels": [
+    -0.0001,
+    [
+     -0.0407,
+     0.0406
+    ],
+    262,
+    "no difference detected"
+   ]
+  },
+  "failure_rate_vmc": 0.0,
+  "cov90_raw": {
+   "dq": 0.629,
+   "vmc": 0.617,
+   "vmc_ind": 0.5
+  },
+  "cov90_recal": {
+   "dq": 0.923,
+   "vmc": 0.908
+  }
+ },
+ "E_oracle_no_failures": {
+  "expected": "H1 positive (VMC worse over all items). This is the truth that scenario E must not hide.",
+  "params": {
+   "gain": 0.7,
+   "hard_share": 0.35,
+   "hard_direct": 1.5,
+   "hard_vmc": 4.3,
+   "fail_hard": 0.0
+  },
+  "contrasts": {
+   "H1 primary": [
+    0.1032,
+    [
+     0.0463,
+     0.1636
+    ]
+   ],
+   "H2": [
+    0.1328,
+    [
+     0.0567,
+     0.2143
+    ]
+   ],
+   "H3": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "H4": [
+    0.0041,
+    [
+     -0.002,
+     0.0103
+    ]
+   ],
+   "H5": [
+    0.1045,
+    [
+     0.0447,
+     0.168
+    ]
+   ],
+   "H6": [
+    0.0003,
+    [
+     -0.0002,
+     0.0007
+    ]
+   ],
+   "S1": [
+    -0.1288,
+    [
+     -0.2025,
+     -0.0552
+    ]
+   ],
+   "S2": [
+    -0.0009,
+    [
+     -0.001,
+     -0.0007
+    ]
+   ]
+  },
+  "h1_verdict": "a worse",
+  "h1_robust": true,
+  "h1_readings": {
+   "all items (primary)": [
+    0.1032,
+    [
+     0.0463,
+     0.1636
+    ],
+    326,
+    "a worse"
+   ],
+   "items where both methods answered": [
+    0.1032,
+    [
+     0.0463,
+     0.1636
+    ],
+    326,
+    "a worse"
+   ],
+   "complete case (rule as first registered)": [
+    0.1032,
+    [
+     0.0463,
+     0.1636
+    ],
+    326,
+    "a worse"
+   ],
+   "piecewise tails on both sides": [
+    0.1031,
+    [
+     0.0461,
+     0.1634
+    ],
+    326,
+    "a worse"
+   ],
+   "without suspect labels": [
+    0.0932,
+    [
+     0.0295,
+     0.1611
+    ],
+    262,
+    "a worse"
+   ]
+  },
+  "failure_rate_vmc": 0.0,
+  "cov90_raw": {
+   "dq": 0.629,
+   "vmc": 0.5,
+   "vmc_ind": 0.5
+  },
+  "cov90_recal": {
+   "dq": 0.911,
+   "vmc": 0.877
+  }
+ },
+ "E_selective_failure": {
+  "expected": "H1 over all items must NOT say VMC is better. The complete-case reading drops the hard items VMC failed on and is expected to lean the wrong way; the report must mark H1 as not robust or as worse.",
+  "params": {
+   "gain": 0.7,
+   "hard_share": 0.35,
+   "hard_direct": 1.5,
+   "hard_vmc": 4.3,
+   "fail_hard": 0.75
+  },
+  "contrasts": {
+   "H1 primary": [
+    0.7026,
+    [
+     0.5057,
+     0.9281
+    ]
+   ],
+   "H2": [
+    0.7029,
+    [
+     0.5032,
+     0.9314
+    ]
+   ],
+   "H3": [
+    0.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "H4": [
+    0.0047,
+    [
+     0.0,
+     0.0097
+    ]
+   ],
+   "H5": [
+    0.7046,
+    [
+     0.5077,
+     0.9308
+    ]
+   ],
+   "H6": [
+    -0.0001,
+    [
+     -0.0003,
+     0.0001
+    ]
+   ],
+   "S1": [
+    0.0,
+    [
+     -0.0736,
+     0.0736
     ]
    ],
    "S2": [
@@ -210,84 +701,212 @@
     ]
    ]
   },
-  "cov90_raw": {
-   "dq": 0.42,
-   "vmc": 0.74,
-   "vmc_ind": 0.74
-  },
-  "cov90_recal": {
-   "dq": 0.907,
-   "vmc": 0.943
-  }
- },
- "D_correlation_known": {
-  "expected": "H3 negative: honoring the true correlation widens VMC toward calibration and lowers raw CRPS.",
-  "contrasts": {
-   "H1 primary": [
-    -0.0177,
+  "h1_verdict": "a worse",
+  "h1_robust": false,
+  "h1_readings": {
+   "all items (primary)": [
+    0.7026,
     [
-     -0.0548,
-     0.0199
-    ]
+     0.5057,
+     0.9281
+    ],
+    326,
+    "a worse"
    ],
-   "H2": [
-    -0.0228,
+   "items where both methods answered": [
+    -0.0128,
     [
-     -0.0699,
-     0.0254
-    ]
+     -0.0625,
+     0.0394
+    ],
+    237,
+    "no difference detected"
    ],
-   "H3": [
-    -0.0145,
+   "complete case (rule as first registered)": [
+    -0.0143,
     [
-     -0.0166,
-     -0.0124
-    ]
+     -0.0636,
+     0.0378
+    ],
+    237,
+    "no difference detected"
    ],
-   "H4": [
-    0.0128,
+   "piecewise tails on both sides": [
+    0.7026,
     [
-     0.0049,
-     0.0208
-    ]
+     0.5057,
+     0.9281
+    ],
+    326,
+    "a worse"
    ],
-   "H5": [
-    -0.0118,
+   "without suspect labels": [
+    0.6079,
     [
-     -0.0518,
-     0.0284
-    ]
-   ],
-   "H6": [
-    -0.0003,
-    [
-     -0.0006,
-     0.0
-    ]
-   ],
-   "S1": [
-    0.03,
-    [
-     -0.04,
-     0.1
-    ]
-   ],
-   "S2": [
-    -0.0003,
-    [
-     -0.0004,
-     -0.0003
-    ]
+     0.4061,
+     0.8409
+    ],
+    262,
+    "a worse"
    ]
   },
+  "failure_rate_vmc": 0.257,
   "cov90_raw": {
-   "dq": 0.613,
-   "vmc": 0.643,
-   "vmc_ind": 0.517
+   "dq": 0.629,
+   "vmc": 0.629,
+   "vmc_ind": 0.629
   },
   "cov90_recal": {
-   "dq": 0.907,
-   "vmc": 0.943
+   "dq": 0.911,
+   "vmc": 0.917
+  }
+ },
+ "power_independent_errors": {
+  "settings": {
+   "n_cal": 110,
+   "n_test": 326,
+   "reps": 400,
+   "err_sd": 0.6,
+   "stated_over_true_spread": 0.5,
+   "error_correlation": 0.0,
+   "bad_label_share": 0.0
+  },
+  "results": {
+   "gain=1.0": {
+    "ci_below_0": 0.03,
+    "ci_above_0": 0.02,
+    "mean_crps_direct": 0.345,
+    "median_fitted_scale_direct": 2.02
+   },
+   "gain=0.9": {
+    "ci_below_0": 0.4275,
+    "ci_above_0": 0.0,
+    "mean_crps_direct": 0.343,
+    "median_fitted_scale_direct": 2.02
+   },
+   "gain=0.8": {
+    "ci_below_0": 0.965,
+    "ci_above_0": 0.0,
+    "mean_crps_direct": 0.344,
+    "median_fitted_scale_direct": 1.96
+   },
+   "gain=0.7": {
+    "ci_below_0": 1.0,
+    "ci_above_0": 0.0,
+    "mean_crps_direct": 0.344,
+    "median_fitted_scale_direct": 1.99
+   }
+  }
+ },
+ "power_correlated_errors": {
+  "settings": {
+   "n_cal": 110,
+   "n_test": 326,
+   "reps": 400,
+   "err_sd": 0.6,
+   "stated_over_true_spread": 0.5,
+   "error_correlation": 0.7,
+   "bad_label_share": 0.0
+  },
+  "results": {
+   "gain=1.0": {
+    "ci_below_0": 0.025,
+    "ci_above_0": 0.0325,
+    "mean_crps_direct": 0.345,
+    "median_fitted_scale_direct": 2.02
+   },
+   "gain=0.9": {
+    "ci_below_0": 0.7225,
+    "ci_above_0": 0.0,
+    "mean_crps_direct": 0.343,
+    "median_fitted_scale_direct": 2.02
+   },
+   "gain=0.8": {
+    "ci_below_0": 1.0,
+    "ci_above_0": 0.0,
+    "mean_crps_direct": 0.344,
+    "median_fitted_scale_direct": 1.96
+   },
+   "gain=0.7": {
+    "ci_below_0": 1.0,
+    "ci_above_0": 0.0,
+    "mean_crps_direct": 0.344,
+    "median_fitted_scale_direct": 1.99
+   }
+  }
+ },
+ "power_with_30pct_bad_labels_independent": {
+  "settings": {
+   "n_cal": 110,
+   "n_test": 326,
+   "reps": 400,
+   "err_sd": 0.6,
+   "stated_over_true_spread": 0.5,
+   "error_correlation": 0.0,
+   "bad_label_share": 0.3
+  },
+  "results": {
+   "gain=1.0": {
+    "ci_below_0": 0.025,
+    "ci_above_0": 0.035,
+    "mean_crps_direct": 2.336,
+    "median_fitted_scale_direct": 5.44
+   },
+   "gain=0.9": {
+    "ci_below_0": 0.07,
+    "ci_above_0": 0.015,
+    "mean_crps_direct": 2.309,
+    "median_fitted_scale_direct": 5.61
+   },
+   "gain=0.8": {
+    "ci_below_0": 0.19,
+    "ci_above_0": 0.005,
+    "mean_crps_direct": 2.296,
+    "median_fitted_scale_direct": 5.44
+   },
+   "gain=0.7": {
+    "ci_below_0": 0.3275,
+    "ci_above_0": 0.0,
+    "mean_crps_direct": 2.322,
+    "median_fitted_scale_direct": 5.61
+   }
+  }
+ },
+ "power_with_30pct_bad_labels_correlated": {
+  "settings": {
+   "n_cal": 110,
+   "n_test": 326,
+   "reps": 400,
+   "err_sd": 0.6,
+   "stated_over_true_spread": 0.5,
+   "error_correlation": 0.7,
+   "bad_label_share": 0.3
+  },
+  "results": {
+   "gain=1.0": {
+    "ci_below_0": 0.0325,
+    "ci_above_0": 0.0375,
+    "mean_crps_direct": 2.336,
+    "median_fitted_scale_direct": 5.44
+   },
+   "gain=0.9": {
+    "ci_below_0": 0.175,
+    "ci_above_0": 0.005,
+    "mean_crps_direct": 2.309,
+    "median_fitted_scale_direct": 5.61
+   },
+   "gain=0.8": {
+    "ci_below_0": 0.4175,
+    "ci_above_0": 0.0,
+    "mean_crps_direct": 2.296,
+    "median_fitted_scale_direct": 5.44
+   },
+   "gain=0.7": {
+    "ci_below_0": 0.665,
+    "ci_above_0": 0.0,
+    "mean_crps_direct": 2.322,
+    "median_fitted_scale_direct": 5.61
+   }
   }
  }
 }

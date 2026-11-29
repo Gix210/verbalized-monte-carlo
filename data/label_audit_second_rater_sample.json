@@ -1,0 +1,311 @@
+{
+ "meta": {
+  "note": "Independent second rating of a random sample of 60 of the 740 distinct questions (seed 20261130), made without sight of the first rater's flags and with web search for facts. Same four flags as data/label_audit_stage2.json. Used only to measure agreement; the eval uses the first rater's flags.",
+  "agreement_keep_vs_drop": 0.883,
+  "cohens_kappa": 0.74,
+  "first_rater_drop_rate_on_sample": 0.383,
+  "second_rater_drop_rate_on_sample": 0.3
+ },
+ "items": [
+  {
+   "id": "train:3",
+   "flag": "bad_label",
+   "reason": "question asks for the gain (about 3 years); 83 is the resulting total lifespan, not the increase"
+  },
+  {
+   "id": "train:30",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "train:40",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "train:43",
+   "flag": "suspect",
+   "reason": "about 10x high for modern wheat (roughly 1.3 t/acre and 250 kg per person-year gives ~2e5 acres); only fits pre-modern yields"
+  },
+  {
+   "id": "train:61",
+   "flag": "bad_label",
+   "reason": "world floor area of ~2.6e11 m2 implies ~3e13 ft3 of building volume; 1e10 buildings of 7600 m3 each overstates it ~100x"
+  },
+  {
+   "id": "train:73",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "train:123",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "train:126",
+   "flag": "bad_label",
+   "reason": "a block needs ~1e23 hashes and a person manages under one SHA-256 hash a day by hand, so ~1e10 years, not 70 days"
+  },
+  {
+   "id": "train:145",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "train:183",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:15",
+   "flag": "suspect",
+   "reason": "assumes a 1.8 microlitre drop; the usual 0.05 mL drop gives ~5e10 (about 27x lower), so it only holds for small raindrop-sized drops"
+  },
+  {
+   "id": "test:52",
+   "flag": "bad_label",
+   "reason": "shipwreck treasure is put at ~$60 billion; $720 trillion exceeds all gold and silver ever mined (~$15 trillion) and looks like the dissolved-gold figure"
+  },
+  {
+   "id": "test:60",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:64",
+   "flag": "suspect",
+   "reason": "time-dependent: plausible for late 2020, but mobile alone reached ~$86M by 2021 and lifetime earnings are now well over $100M, 5-15x above this"
+  },
+  {
+   "id": "test:67",
+   "flag": "suspect",
+   "reason": "ratio of stratosphere depth to atmosphere depth has nothing to do with engines; fuel burned in engines implies ~0.05-0.1%, roughly 10x lower"
+  },
+  {
+   "id": "test:83",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:88",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:93",
+   "flag": "suspect",
+   "reason": "human brain is ~2% of body mass, not 25%; a typical 1 pg bacterium gives ~2e-14 g, about 12x lower, though it depends on the cell mass assumed"
+  },
+  {
+   "id": "test:96",
+   "flag": "bad_label",
+   "reason": "divides a yearly subscription price by a show budget, a unitless ratio rather than a per-viewer value (roughly cents to a dollar)"
+  },
+  {
+   "id": "test:97",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:116",
+   "flag": "bad_label",
+   "reason": "world energy use is ~6e20 J/yr, not 5.75e26; lightning at ~1e18-5e18 J/yr is ~0.2-1%, not 8e-9"
+  },
+  {
+   "id": "test:128",
+   "flag": "bad_label",
+   "reason": "flour particles are ~10-100 micron, i.e. 1e6-1e8 per gram; 0.1 mg per particle would be a 0.5 mm grain"
+  },
+  {
+   "id": "test:130",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:143",
+   "flag": "bad_label",
+   "reason": "a house weighs ~1e5 kg; 1040 kg is just ~10 m2 of single-brick wall from a 4 m perimeter"
+  },
+  {
+   "id": "test:150",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:173",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:186",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:193",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:210",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:218",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:224",
+   "flag": "suspect",
+   "reason": "a notebook cover is ~0.05 m2, not 1 m2; realistic counts are ~20-200 depending on sticker size, so 800 is probably ~10x high"
+  },
+  {
+   "id": "test:229",
+   "flag": "bad_label",
+   "reason": "making a TV takes ~1e9 J (hundreds of kWh); 250 J is the energy to lift it a few metres"
+  },
+  {
+   "id": "test:248",
+   "flag": "bad_label",
+   "reason": "a diatom is a single cell of ~1e-9 g and fixes about that much CO2; 0.78 lb is ~1e11 times too much"
+  },
+  {
+   "id": "test:278",
+   "flag": "ill_posed",
+   "reason": "yes/no question hinging on an unstated current infection rate"
+  },
+  {
+   "id": "test:283",
+   "flag": "bad_label",
+   "reason": "~90 Mt/yr of apples is ~5e11 fruit a year, so ~1e11 exist at once; 2 million trees is ~1000x too few"
+  },
+  {
+   "id": "test:299",
+   "flag": "bad_label",
+   "reason": "7.67e9 / 227444 km2 = 3.4e4 people per km2; 0.034 is the per-m2 value given a per-km2 unit"
+  },
+  {
+   "id": "test:308",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:319",
+   "flag": "suspect",
+   "reason": "pressure-times-area inputs are arbitrary; hand force is ~500-1000 N and the levered prying force ~1e4 N, so 250 N is 3x or 40x low depending on which is meant"
+  },
+  {
+   "id": "test:322",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:325",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:329",
+   "flag": "bad_label",
+   "reason": "200000/10 is 20000, not 2000; stars paid $20M+ a film or $50M+ a year earn roughly $20k-40k per hour"
+  },
+  {
+   "id": "test:350",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:359",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:361",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:366",
+   "flag": "bad_label",
+   "reason": "wind force grows with speed squared; ~50 m/s (2e5 m/h) slides a car, whereas 3.2e7 m/h is 9 km/s"
+  },
+  {
+   "id": "test:413",
+   "flag": "bad_label",
+   "reason": "density taken as 3.34 g/m3 instead of g/cm3; the Moon's volume is 2.2e19 m3"
+  },
+  {
+   "id": "test:416",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:423",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:426",
+   "flag": "bad_label",
+   "reason": "all oceans together hold ~1.3e21 L, so 5e23 L of blood is hundreds of times the entire ocean; tinting needs far less than 1:1"
+  },
+  {
+   "id": "test:429",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:435",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:436",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:437",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:442",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:449",
+   "flag": "bad_label",
+   "reason": "calculation counts leaves (2.3e13) and never converts to mass; total leaf mass is ~1e10 kg"
+  },
+  {
+   "id": "test:484",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:513",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:515",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:533",
+   "flag": "ok",
+   "reason": ""
+  },
+  {
+   "id": "test:556",
+   "flag": "suspect",
+   "reason": "rock mass and drop height are invented; an unspecified impact could be anything from ~1e4 J to asteroid-scale"
+  }
+ ]
+}

@@ -20,6 +20,7 @@ import numpy as np
 from scipy.stats import norm
 
 _EPS = 1e-12
+STANDARD_PROBS = (0.05, 0.25, 0.5, 0.75, 0.95)
 
 
 class ElicitationError(ValueError):
@@ -113,12 +114,45 @@ class QuantileDist:
                 "method": self.method, "notes": self.notes}
 
 
+def parse_quantile_dict(q, require_standard: bool = False):
+    """Turn {"5": v, "25": v, ...} into (probs, values).
+
+    Keys may be percentages ("5") or fractions ("0.05"); every path through the
+    code uses this one rule. With `require_standard` the reply must contain
+    exactly the 5/25/50/75/95 quantiles that the prompts ask for, so a reply
+    with other or fewer levels is counted as invalid instead of being fitted
+    quietly to something the model did not say."""
+    if not isinstance(q, dict) or not q:
+        raise ElicitationError("quantiles must be a non-empty JSON object")
+    probs, vals = [], []
+    for k, v in q.items():
+        if isinstance(v, bool):
+            raise ElicitationError(f"non-numeric quantile value for {k!r}")
+        try:
+            f, x = float(k), float(v)
+        except (TypeError, ValueError):
+            raise ElicitationError(f"non-numeric quantile entry {k!r}: {v!r}") from None
+        probs.append(f / 100.0 if f >= 1 else f)
+        vals.append(x)
+    probs, vals = np.array(probs), np.array(vals)
+    if len(np.unique(np.round(probs, 9))) != len(probs):
+        raise ElicitationError("duplicate quantile levels")
+    if require_standard and sorted(np.round(probs, 6).tolist()) != list(STANDARD_PROBS):
+        raise ElicitationError(f"expected exactly the 5/25/50/75/95 quantiles, got levels {sorted(probs.tolist())}")
+    return probs, vals
+
+
 def repair_quantiles(probs, values, lower=None):
     """Best-effort repair of a malformed elicitation. Returns (probs, values, notes).
 
-    Sorting is allowed (the model sometimes lists values out of order); ties
-    are broken by a 1e-6 relative nudge; values at/below the lower bound are
-    raised just above it. Every repair is reported so it can be counted.
+    Sorting is allowed (the model sometimes lists values out of order) and ties
+    are broken by a 1e-6 relative nudge. Every repair is reported so it can be
+    counted.
+
+    A value at or below the lower bound is NOT repaired. Raising a 5th
+    percentile of 0 to 1e-9 used to pass as a repair, but in log space that
+    invents a tail nine orders of magnitude long. Such a reply contradicts its
+    own bound, so QuantileDist rejects it and it is counted as invalid.
     """
     notes = []
     p = np.asarray(probs, float)
@@ -128,10 +162,6 @@ def repair_quantiles(probs, values, lower=None):
     if np.any(np.diff(v) < 0):
         v = np.sort(v)
         notes.append("values sorted")
-    if lower is not None and np.any(v <= lower):
-        floor = lower + max(abs(lower), 1.0) * 1e-9
-        v = np.maximum(v, floor)
-        notes.append("values raised above lower bound")
     for i in range(1, len(v)):
         if v[i] <= v[i - 1]:
             v[i] = v[i - 1] + max(abs(v[i - 1]), 1e-12) * 1e-6

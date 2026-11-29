@@ -7,10 +7,9 @@ from dataclasses import dataclass, field
 import numpy as np
 
 from . import formula as F
-from .quantiles import ElicitationError, QuantileDist, repair_quantiles
+from .quantiles import STANDARD_PROBS, ElicitationError, QuantileDist, parse_quantile_dict, repair_quantiles
 
 _NAME = re.compile(r"^[A-Za-z_][A-Za-z0-9_]*$")
-STANDARD_PROBS = (0.05, 0.25, 0.5, 0.75, 0.95)
 
 
 @dataclass
@@ -38,22 +37,35 @@ class VMCModel:
 
     @classmethod
     def from_dict(cls, d: dict, question: str = "", target_unit: str = "", repair: bool = True,
-                  fit_method: str = "metalog") -> "VMCModel":
+                  fit_method: str = "metalog", require_standard: bool = False) -> "VMCModel":
+        """`require_standard` insists on exactly the 5/25/50/75/95 quantiles for
+        every input (the eval uses it); hand-written models may use other levels."""
         warnings: list[str] = []
+        if not isinstance(d, dict):
+            raise ElicitationError("model must be a JSON object")
         raw_vars = d.get("variables") or []
-        if not raw_vars:
+        if not isinstance(raw_vars, list) or not raw_vars:
             raise ElicitationError("no variables")
         variables, seen = [], set()
         for rv in raw_vars:
+            if not isinstance(rv, dict):
+                raise ElicitationError("each variable must be a JSON object")
             name = str(rv.get("name", "")).strip()
             if not _NAME.match(name) or name in seen:
                 raise ElicitationError(f"bad or duplicate variable name {name!r}")
+            if name in F.FUNCTION_NAMES:
+                raise ElicitationError(f"variable name {name!r} is also a function name")
             seen.add(name)
-            q = rv.get("quantiles") or {}
-            probs = np.array([float(k) / (100.0 if float(k) > 1 else 1.0) for k in q.keys()])
-            vals = np.array([float(v) for v in q.values()])
+            probs, vals = parse_quantile_dict(rv.get("quantiles"), require_standard=require_standard)
+            # An omitted bound means 0, as the prompt states. If the quantiles then
+            # reach 0 or below, the fit rejects the reply (see repair_quantiles).
             lower = rv.get("lower_bound", 0.0)
-            lower = None if lower is None else float(lower)
+            try:
+                lower = None if lower is None else float(lower)
+            except (TypeError, ValueError):
+                raise ElicitationError(f"non-numeric lower_bound for {name!r}") from None
+            if lower is not None and not np.isfinite(lower):
+                raise ElicitationError(f"non-finite lower_bound for {name!r}")
             repairs: list[str] = []
             if repair:
                 probs, vals, repairs = repair_quantiles(probs, vals, lower)
@@ -63,8 +75,21 @@ class VMCModel:
         names = [v.name for v in variables]
         idx = {n: i for i, n in enumerate(names)}
         S = np.eye(len(names))
-        for c in d.get("correlations") or []:
-            a, b, rho = c.get("a"), c.get("b"), float(c.get("spearman", 0.0))
+        corr = d.get("correlations") or []
+        for c in corr if isinstance(corr, list) else []:
+            # A malformed entry is treated like an omitted one (independence for
+            # that pair) and recorded; it does not void the whole forecast.
+            if not isinstance(c, dict):
+                warnings.append("ignored malformed correlation entry")
+                continue
+            a, b = c.get("a"), c.get("b")
+            try:
+                rho = float(c.get("spearman", 0.0))
+            except (TypeError, ValueError):
+                rho = float("nan")
+            if not np.isfinite(rho):
+                warnings.append(f"ignored correlation {a}-{b}: not a number")
+                continue
             if a not in idx or b not in idx or a == b:
                 warnings.append(f"ignored correlation {a}-{b}")
                 continue

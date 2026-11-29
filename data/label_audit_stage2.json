@@ -1,0 +1,3702 @@
+[
+ {
+  "id": "train:0",
+  "flag": "bad_label",
+  "reason": "coin volume fact about 28x too large; \"how large\" also unclear"
+ },
+ {
+  "id": "train:1",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:2",
+  "flag": "suspect",
+  "reason": "number density of air off ~75x, but hall size is unknowable"
+ },
+ {
+  "id": "train:3",
+  "flag": "bad_label",
+  "reason": "label is the new lifespan (83); the question asks the gain (a few years)"
+ },
+ {
+  "id": "train:4",
+  "flag": "suspect",
+  "reason": "\"fill\" suggests volume, label uses mass ratio"
+ },
+ {
+  "id": "train:5",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:6",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:7",
+  "flag": "ill_posed",
+  "reason": "no defined answer: any force moves a planet"
+ },
+ {
+  "id": "train:8",
+  "flag": "bad_label",
+  "reason": "ocean area fact off by 10^6; real mean bottom pressure is hundreds of atm"
+ },
+ {
+  "id": "train:9",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:10",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:11",
+  "flag": "suspect",
+  "reason": "stock of paper undefined; label looks 1-2 orders low"
+ },
+ {
+  "id": "train:12",
+  "flag": "bad_label",
+  "reason": "building volume taken as floor area x full height, ~200x too large"
+ },
+ {
+  "id": "train:13",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:14",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:15",
+  "flag": "bad_label",
+  "reason": "uses bulk gold density, not nuclear density; diameter off ~4 orders"
+ },
+ {
+  "id": "train:16",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:17",
+  "flag": "bad_label",
+  "reason": "bomb energy ~60x too low and tsunami energy too high; ratio off ~3 orders"
+ },
+ {
+  "id": "train:18",
+  "flag": "bad_label",
+  "reason": "1% of the atmosphere is ~12,000 cubic miles; label 309"
+ },
+ {
+  "id": "train:19",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:20",
+  "flag": "ill_posed",
+  "reason": "\"individual life forms\" reads as organisms (~10^30); label counts species"
+ },
+ {
+  "id": "train:21",
+  "flag": "bad_label",
+  "reason": "invented capacity and learning rate; answer off by tens of orders"
+ },
+ {
+  "id": "train:22",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:23",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:24",
+  "flag": "ill_posed",
+  "reason": "invented scenario and invented facts; no defined answer"
+ },
+ {
+  "id": "train:25",
+  "flag": "ill_posed",
+  "reason": "quantity undefined; label is a pressure"
+ },
+ {
+  "id": "train:26",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:27",
+  "flag": "suspect",
+  "reason": "location-specific traffic; label looks ~10x high"
+ },
+ {
+  "id": "train:28",
+  "flag": "suspect",
+  "reason": "uses engine rpm for wheel rpm; ~8-10x high"
+ },
+ {
+  "id": "train:29",
+  "flag": "bad_label",
+  "reason": "area per kg of trash off by ~4 orders"
+ },
+ {
+  "id": "train:30",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:31",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:32",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:33",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:34",
+  "flag": "suspect",
+  "reason": "\"so far\" undefined (this year or ever)"
+ },
+ {
+  "id": "train:35",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:36",
+  "flag": "bad_label",
+  "reason": "food calories (kcal) written as cal: 1000x in the stated unit"
+ },
+ {
+  "id": "train:37",
+  "flag": "ill_posed",
+  "reason": "invented facts; quantity undefined"
+ },
+ {
+  "id": "train:38",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:39",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:40",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:41",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:42",
+  "flag": "bad_label",
+  "reason": "counts one team's 162 games, not the league's ~2,430; ~20x low"
+ },
+ {
+  "id": "train:43",
+  "flag": "suspect",
+  "reason": "yield and intake assumptions make it ~5-12x high"
+ },
+ {
+  "id": "train:44",
+  "flag": "bad_label",
+  "reason": "skin area is ~1.8 m2 (18,000 cm2); label 365 cm2"
+ },
+ {
+  "id": "train:45",
+  "flag": "suspect",
+  "reason": "pool volume and catchment area inconsistent; ~7x"
+ },
+ {
+  "id": "train:46",
+  "flag": "suspect",
+  "reason": "server count is a 2009-era figure, ~2 orders below today"
+ },
+ {
+  "id": "train:47",
+  "flag": "ill_posed",
+  "reason": "\"derail\" undefined; formula uses Earth radius instead of orbit radius"
+ },
+ {
+  "id": "train:48",
+  "flag": "bad_label",
+  "reason": "garbage size facts; spacing should be ~1 m, label 1e-14 m"
+ },
+ {
+  "id": "train:49",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:50",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:51",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:52",
+  "flag": "bad_label",
+  "reason": "implies a ~9 A vibration motor; real draw is ~100x smaller"
+ },
+ {
+  "id": "train:53",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:54",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:55",
+  "flag": "ill_posed",
+  "reason": "invented threshold; no defined answer"
+ },
+ {
+  "id": "train:56",
+  "flag": "bad_label",
+  "reason": "daily global rainfall is ~330 cubic miles; label 7e-5"
+ },
+ {
+  "id": "train:57",
+  "flag": "suspect",
+  "reason": "label says unchanged; physics gives ~10 to ~110 days depending on reading"
+ },
+ {
+  "id": "train:58",
+  "flag": "bad_label",
+  "reason": "geometry needs ~2,000 km; label 88 km from an invented ratio"
+ },
+ {
+  "id": "train:59",
+  "flag": "bad_label",
+  "reason": "a cubic mile of seawater holds ~4e9 tons of oxygen; label 2e13"
+ },
+ {
+  "id": "train:60",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:61",
+  "flag": "ill_posed",
+  "reason": "quantity undefined; invented building count"
+ },
+ {
+  "id": "train:62",
+  "flag": "ill_posed",
+  "reason": "invented scenario; no defined answer"
+ },
+ {
+  "id": "train:63",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:64",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:66",
+  "flag": "ill_posed",
+  "reason": "invented scenario; label is a count of kicks"
+ },
+ {
+  "id": "train:67",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:68",
+  "flag": "bad_label",
+  "reason": "\"expel\" means breathing (~4e8 t); label counts industrial emissions and water use, 4 orders more"
+ },
+ {
+  "id": "train:69",
+  "flag": "ill_posed",
+  "reason": "invented scenario"
+ },
+ {
+  "id": "train:70",
+  "flag": "bad_label",
+  "reason": "steel density written per km3 is 1000x too low"
+ },
+ {
+  "id": "train:71",
+  "flag": "bad_label",
+  "reason": "invented strength figure; label ~3 orders above any real bone load"
+ },
+ {
+  "id": "train:72",
+  "flag": "ill_posed",
+  "reason": "invented scenario"
+ },
+ {
+  "id": "train:73",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:74",
+  "flag": "ill_posed",
+  "reason": "invented scenario"
+ },
+ {
+  "id": "train:75",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:76",
+  "flag": "suspect",
+  "reason": "rider count looks ~10x high"
+ },
+ {
+  "id": "train:77",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:78",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:79",
+  "flag": "bad_label",
+  "reason": "insect mass taken as ~1 mg and meat total too low; ~20-90x"
+ },
+ {
+  "id": "train:80",
+  "flag": "ill_posed",
+  "reason": "invented physics"
+ },
+ {
+  "id": "train:81",
+  "flag": "ill_posed",
+  "reason": "no defined answer"
+ },
+ {
+  "id": "train:82",
+  "flag": "bad_label",
+  "reason": "world power figure 1000x too high; real share is several percent"
+ },
+ {
+  "id": "train:83",
+  "flag": "bad_label",
+  "reason": "label is an enrolment rate; question asks share per school (~1%)"
+ },
+ {
+  "id": "train:84",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:85",
+  "flag": "bad_label",
+  "reason": "cereal sowing alone exceeds 1e15 seeds; label 8.6e13"
+ },
+ {
+  "id": "train:86",
+  "flag": "bad_label",
+  "reason": "grain volume ~4 orders too small; real count ~1e18"
+ },
+ {
+  "id": "train:87",
+  "flag": "bad_label",
+  "reason": "sphere out to Earth is ~1.4e34 m3, not 2.7e40; fraction ~1e-7"
+ },
+ {
+  "id": "train:88",
+  "flag": "bad_label",
+  "reason": "sensory input is ~1e7 bit/s; label is the conscious rate, 60 bit/s"
+ },
+ {
+  "id": "train:89",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:90",
+  "flag": "bad_label",
+  "reason": "water intake taken as ~3,300 L/day; label ~600x high"
+ },
+ {
+  "id": "train:91",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:92",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:93",
+  "flag": "bad_label",
+  "reason": "fuel pump delivers ~10-20 MW; label 833 in a nonsense unit"
+ },
+ {
+  "id": "train:95",
+  "flag": "bad_label",
+  "reason": "engine rpm used for wheel rpm; ~13x"
+ },
+ {
+  "id": "train:96",
+  "flag": "bad_label",
+  "reason": "scaled by volume ratio instead of diameter ratio; ~4 orders"
+ },
+ {
+  "id": "train:97",
+  "flag": "ill_posed",
+  "reason": "\"cables\" undefined; invented count"
+ },
+ {
+  "id": "train:98",
+  "flag": "ill_posed",
+  "reason": "invented cost basis"
+ },
+ {
+  "id": "train:99",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:100",
+  "flag": "suspect",
+  "reason": "\"current arrays\" could mean 36 km or Earth-size baselines"
+ },
+ {
+  "id": "train:101",
+  "flag": "suspect",
+  "reason": "rounding artefact gives 0.49 km; real rise ~0.06-0.08 km"
+ },
+ {
+  "id": "train:102",
+  "flag": "bad_label",
+  "reason": "lake volume fact garbage; real count ~4e20 drops"
+ },
+ {
+  "id": "train:103",
+  "flag": "ill_posed",
+  "reason": "time-dependent and undefined population"
+ },
+ {
+  "id": "train:104",
+  "flag": "ill_posed",
+  "reason": "invented inputs; calculation divides fuel by a mass difference"
+ },
+ {
+  "id": "train:105",
+  "flag": "bad_label",
+  "reason": "pizza uses on the order of 0.05% of world grain; label 18%"
+ },
+ {
+  "id": "train:106",
+  "flag": "ill_posed",
+  "reason": "invented scaling; no defined answer"
+ },
+ {
+  "id": "train:107",
+  "flag": "suspect",
+  "reason": "auditorium volume looks ~10x small"
+ },
+ {
+  "id": "train:108",
+  "flag": "ill_posed",
+  "reason": "key fact missing; no defined answer"
+ },
+ {
+  "id": "train:110",
+  "flag": "bad_label",
+  "reason": "label is hours for one student; question asks the US total"
+ },
+ {
+  "id": "train:111",
+  "flag": "ill_posed",
+  "reason": "refers to \"the same distance\" that is not in the text"
+ },
+ {
+  "id": "train:112",
+  "flag": "bad_label",
+  "reason": "label counts cells (~1e12), not colonies"
+ },
+ {
+  "id": "train:113",
+  "flag": "ill_posed",
+  "reason": "invented threshold"
+ },
+ {
+  "id": "train:114",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:115",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:116",
+  "flag": "bad_label",
+  "reason": "uses the roll's outer surface, not the paper area; ~100x low"
+ },
+ {
+  "id": "train:117",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:118",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:119",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:121",
+  "flag": "ill_posed",
+  "reason": "assumption-driven; distance not defined"
+ },
+ {
+  "id": "train:122",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:123",
+  "flag": "ill_posed",
+  "reason": "invented inputs"
+ },
+ {
+  "id": "train:124",
+  "flag": "suspect",
+  "reason": "time-use data suggests ~5%; label 37.5%"
+ },
+ {
+  "id": "train:125",
+  "flag": "suspect",
+  "reason": "mixes pounds and onions; ~9x high"
+ },
+ {
+  "id": "train:126",
+  "flag": "bad_label",
+  "reason": "hand hashing vs network hashrate gives ~1e13 minutes; label 1e5"
+ },
+ {
+  "id": "train:127",
+  "flag": "bad_label",
+  "reason": "uses all workers in the city, not city employees; ~50x high"
+ },
+ {
+  "id": "train:128",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:129",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:130",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:132",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:133",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:134",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:135",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:136",
+  "flag": "ill_posed",
+  "reason": "refers to \"this new lunar ocean\" that is not in the text"
+ },
+ {
+  "id": "train:137",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:138",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:139",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:140",
+  "flag": "suspect",
+  "reason": "actual planting was ~8,000 trees; label 1,000"
+ },
+ {
+  "id": "train:141",
+  "flag": "bad_label",
+  "reason": "salt share taken as 23% by volume; real ~2e16 m3"
+ },
+ {
+  "id": "train:142",
+  "flag": "bad_label",
+  "reason": "US daily print run is tens of millions; label 126,030"
+ },
+ {
+  "id": "train:143",
+  "flag": "suspect",
+  "reason": "streaming emission figure disputed; label may be 10x+ low"
+ },
+ {
+  "id": "train:144",
+  "flag": "ill_posed",
+  "reason": "scope undefined (one stop, one driver, one country)"
+ },
+ {
+  "id": "train:145",
+  "flag": "ill_posed",
+  "reason": "invented inputs; no defined answer"
+ },
+ {
+  "id": "train:146",
+  "flag": "bad_label",
+  "reason": "store inventory is several million dollars; label 100,000"
+ },
+ {
+  "id": "train:147",
+  "flag": "suspect",
+  "reason": "energy per pop-it looks ~100x too small"
+ },
+ {
+  "id": "train:148",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:149",
+  "flag": "bad_label",
+  "reason": "average price taken as 100 million; total ~2 orders high"
+ },
+ {
+  "id": "train:150",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:151",
+  "flag": "bad_label",
+  "reason": "about 1.1e11 humans have lived; label 8.4e14"
+ },
+ {
+  "id": "train:152",
+  "flag": "bad_label",
+  "reason": "nucleus volume fact ~100x small; fraction is ~1e-13"
+ },
+ {
+  "id": "train:153",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:154",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:155",
+  "flag": "bad_label",
+  "reason": "Earth's spin angular momentum is ~6e33; label 4e26"
+ },
+ {
+  "id": "train:156",
+  "flag": "ill_posed",
+  "reason": "no defined quantity"
+ },
+ {
+  "id": "train:157",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:158",
+  "flag": "ill_posed",
+  "reason": "invented inputs"
+ },
+ {
+  "id": "train:159",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:160",
+  "flag": "ill_posed",
+  "reason": "invented inputs; no defined answer"
+ },
+ {
+  "id": "train:161",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:162",
+  "flag": "suspect",
+  "reason": "handshake rate unknowable; label may be 10x+ low"
+ },
+ {
+  "id": "train:163",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:164",
+  "flag": "suspect",
+  "reason": "analog record; digital equivalent unclear"
+ },
+ {
+  "id": "train:166",
+  "flag": "bad_label",
+  "reason": "molecular speed is ~500 m/s; label 0.0026"
+ },
+ {
+  "id": "train:167",
+  "flag": "ill_posed",
+  "reason": "invented inputs"
+ },
+ {
+  "id": "train:168",
+  "flag": "ill_posed",
+  "reason": "invented acceleration time; no defined answer"
+ },
+ {
+  "id": "train:169",
+  "flag": "suspect",
+  "reason": "uptake per house plant looks ~10x high"
+ },
+ {
+  "id": "train:170",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:171",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:172",
+  "flag": "bad_label",
+  "reason": "counts one player's 100 short strokes; a section travels km"
+ },
+ {
+  "id": "train:173",
+  "flag": "bad_label",
+  "reason": "a plant emits a few million tons a year; label ~1e10"
+ },
+ {
+  "id": "train:174",
+  "flag": "bad_label",
+  "reason": "assumes whole road surface is painted; ~20x high"
+ },
+ {
+  "id": "train:175",
+  "flag": "ill_posed",
+  "reason": "unknowable; dominated by insects and sea life"
+ },
+ {
+  "id": "train:176",
+  "flag": "suspect",
+  "reason": "a water film on skin weighs ~100 g or more; label 15 g"
+ },
+ {
+  "id": "train:177",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:178",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:179",
+  "flag": "suspect",
+  "reason": "election-year polling reaches millions; label 1e5"
+ },
+ {
+  "id": "train:180",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:181",
+  "flag": "bad_label",
+  "reason": "uses bulk gold density, not nuclear; ~4 orders"
+ },
+ {
+  "id": "train:182",
+  "flag": "bad_label",
+  "reason": "a litre of air holds ~2.5e22 molecules; label 5e26"
+ },
+ {
+  "id": "train:183",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "train:184",
+  "flag": "bad_label",
+  "reason": "400 tubs cannot fill a room; ~25x low"
+ },
+ {
+  "id": "val:2",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "val:4",
+  "flag": "ill_posed",
+  "reason": "invented inputs"
+ },
+ {
+  "id": "val:6",
+  "flag": "suspect",
+  "reason": "divides masses; pulling force gives ~20-40x fewer"
+ },
+ {
+  "id": "val:7",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "val:12",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "val:17",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "val:30",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "val:34",
+  "flag": "bad_label",
+  "reason": "a model rocket lifts ~0.1 kg, not 40 lb"
+ },
+ {
+  "id": "val:38",
+  "flag": "suspect",
+  "reason": "dissolved solids taken as 7 g; ratio likely 10x+ higher"
+ },
+ {
+  "id": "val:40",
+  "flag": "bad_label",
+  "reason": "a house takes ~10,000 bricks; label 708"
+ },
+ {
+  "id": "val:44",
+  "flag": "bad_label",
+  "reason": "nothing solid is 10 Jupiter volumes; rocky limit is a few Earth volumes"
+ },
+ {
+  "id": "val:47",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "val:52",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "val:54",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "val:59",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "val:61",
+  "flag": "suspect",
+  "reason": "roster is ~100 players, not 11; thread length unclear"
+ },
+ {
+  "id": "val:65",
+  "flag": "ill_posed",
+  "reason": "no defined answer"
+ },
+ {
+  "id": "val:69",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "val:80",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "val:81",
+  "flag": "bad_label",
+  "reason": "a 5 mm layer is not a film; monolayers need ~6 orders less; lake size arbitrary"
+ },
+ {
+  "id": "val:83",
+  "flag": "ill_posed",
+  "reason": "yes/no question with a unit-ambiguous label"
+ },
+ {
+  "id": "val:103",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "val:105",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "val:108",
+  "flag": "ill_posed",
+  "reason": "reads \"food chain\" as restaurant chains; no defined quantity"
+ },
+ {
+  "id": "val:114",
+  "flag": "bad_label",
+  "reason": "counts one customer's haircuts, not the barber's ~200,000; ~300x low"
+ },
+ {
+  "id": "val:117",
+  "flag": "ill_posed",
+  "reason": "invented inputs"
+ },
+ {
+  "id": "val:118",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:0",
+  "flag": "bad_label",
+  "reason": "ball volume given in km3 is ~9 orders too large"
+ },
+ {
+  "id": "test:1",
+  "flag": "bad_label",
+  "reason": "Earth intercepts ~4.5e-10 of the Sun's output; label 0.23"
+ },
+ {
+  "id": "test:2",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:3",
+  "flag": "bad_label",
+  "reason": "program is a Coulomb-law calculation; real force is ~5,000 N"
+ },
+ {
+  "id": "test:4",
+  "flag": "ill_posed",
+  "reason": "not a numeric question"
+ },
+ {
+  "id": "test:5",
+  "flag": "ill_posed",
+  "reason": "invented inputs; scope undefined"
+ },
+ {
+  "id": "test:6",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:7",
+  "flag": "suspect",
+  "reason": "structure mass likely ~10x higher"
+ },
+ {
+  "id": "test:9",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:10",
+  "flag": "bad_label",
+  "reason": "US annual vehicle miles fact ~5 orders too small"
+ },
+ {
+  "id": "test:11",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:12",
+  "flag": "bad_label",
+  "reason": "exponential growth takes ~13 hours; label 5e35 hours"
+ },
+ {
+  "id": "test:13",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:14",
+  "flag": "ill_posed",
+  "reason": "invented inputs; no defined answer"
+ },
+ {
+  "id": "test:15",
+  "flag": "bad_label",
+  "reason": "drop volume ~28x too small"
+ },
+ {
+  "id": "test:16",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:17",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:18",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:19",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:20",
+  "flag": "bad_label",
+  "reason": "about 2.8 kg; label 2,772 (1000x unit slip)"
+ },
+ {
+  "id": "test:21",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:22",
+  "flag": "ill_posed",
+  "reason": "label is a new daily total per person; question asks an aggregate extra"
+ },
+ {
+  "id": "test:23",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:24",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:25",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:26",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:27",
+  "flag": "bad_label",
+  "reason": "one class and a 10 sq-inch pizza; campus total is ~3-4 orders more"
+ },
+ {
+  "id": "test:28",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:29",
+  "flag": "suspect",
+  "reason": "annual pickle count looks 10x+ low"
+ },
+ {
+  "id": "test:30",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:31",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:32",
+  "flag": "suspect",
+  "reason": "scope undefined; invented inputs"
+ },
+ {
+  "id": "test:34",
+  "flag": "suspect",
+  "reason": "trees per book looks ~5-10x high and book count high"
+ },
+ {
+  "id": "test:35",
+  "flag": "ill_posed",
+  "reason": "no physical answer"
+ },
+ {
+  "id": "test:36",
+  "flag": "ill_posed",
+  "reason": "scope undefined (one shower or everyone)"
+ },
+ {
+  "id": "test:37",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:38",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:39",
+  "flag": "ill_posed",
+  "reason": "duration undefined; invented rate"
+ },
+ {
+  "id": "test:40",
+  "flag": "suspect",
+  "reason": "snow volume ~10x too large for a walkway"
+ },
+ {
+  "id": "test:41",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:42",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:43",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:44",
+  "flag": "bad_label",
+  "reason": "marine life would lower sea level ~0.1 mm; label 13 m"
+ },
+ {
+  "id": "test:45",
+  "flag": "bad_label",
+  "reason": "uses world annual road deaths; US total is ~4 million"
+ },
+ {
+  "id": "test:46",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:47",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:48",
+  "flag": "ill_posed",
+  "reason": "invented inputs; unit is power"
+ },
+ {
+  "id": "test:49",
+  "flag": "ill_posed",
+  "reason": "yes/no question"
+ },
+ {
+  "id": "test:50",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:51",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:52",
+  "flag": "bad_label",
+  "reason": "usual estimate is tens of billions of dollars; label 7e14"
+ },
+ {
+  "id": "test:54",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:55",
+  "flag": "bad_label",
+  "reason": "about 1,400 passes a day; label counts all cells passing (3e16)"
+ },
+ {
+  "id": "test:56",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:57",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:58",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:59",
+  "flag": "bad_label",
+  "reason": "hearts pump ~2e12 L a day nationally; label is donated blood"
+ },
+ {
+  "id": "test:60",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:61",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:62",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:63",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:64",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:65",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:66",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:67",
+  "flag": "suspect",
+  "reason": "nonsense derivation; value ~10x above a fuel-based estimate"
+ },
+ {
+  "id": "test:68",
+  "flag": "bad_label",
+  "reason": "salt layer would be tens of metres; label 660 km"
+ },
+ {
+  "id": "test:69",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:70",
+  "flag": "ill_posed",
+  "reason": "refers to \"this city\" that is not in the text"
+ },
+ {
+  "id": "test:71",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:72",
+  "flag": "ill_posed",
+  "reason": "air-pocket size undefined"
+ },
+ {
+  "id": "test:73",
+  "flag": "bad_label",
+  "reason": "150 kN is orders above any force a finger can apply or skin can take"
+ },
+ {
+  "id": "test:74",
+  "flag": "bad_label",
+  "reason": "answer should be hundreds of minutes; label 6.5e-30"
+ },
+ {
+  "id": "test:75",
+  "flag": "ill_posed",
+  "reason": "\"how hard\" undefined; inconsistent inputs"
+ },
+ {
+  "id": "test:76",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:77",
+  "flag": "ill_posed",
+  "reason": "invented inputs"
+ },
+ {
+  "id": "test:78",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:79",
+  "flag": "suspect",
+  "reason": "sheet area ~8x too large"
+ },
+ {
+  "id": "test:80",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:81",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:82",
+  "flag": "ill_posed",
+  "reason": "quantity undefined"
+ },
+ {
+  "id": "test:83",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:84",
+  "flag": "bad_label",
+  "reason": "label is dollars per person; question asks a percentage of the deficit"
+ },
+ {
+  "id": "test:85",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:86",
+  "flag": "bad_label",
+  "reason": "gh/c gives ~0.05 degrees; label 2.5"
+ },
+ {
+  "id": "test:87",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:88",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:89",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:90",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:91",
+  "flag": "bad_label",
+  "reason": "one class and a 10 sq-inch pizza; ~2 orders low"
+ },
+ {
+  "id": "test:92",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:93",
+  "flag": "bad_label",
+  "reason": "brain share taken as 1/4 instead of ~1/50"
+ },
+ {
+  "id": "test:94",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:95",
+  "flag": "ill_posed",
+  "reason": "quantity undefined"
+ },
+ {
+  "id": "test:96",
+  "flag": "ill_posed",
+  "reason": "invented inputs; quantity undefined"
+ },
+ {
+  "id": "test:97",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:98",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:99",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:100",
+  "flag": "ill_posed",
+  "reason": "invented inputs; no defined answer"
+ },
+ {
+  "id": "test:101",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:102",
+  "flag": "bad_label",
+  "reason": "consumption is a mass (~1 million tonnes); label is a particle count"
+ },
+ {
+  "id": "test:103",
+  "flag": "ill_posed",
+  "reason": "no defined answer; unrelated fact text"
+ },
+ {
+  "id": "test:104",
+  "flag": "bad_label",
+  "reason": "proved reserves are ~1.7e12 barrels; label ~1e14 from a nonsense formula"
+ },
+ {
+  "id": "test:105",
+  "flag": "suspect",
+  "reason": "usual figure is under one acre; label ~9"
+ },
+ {
+  "id": "test:106",
+  "flag": "ill_posed",
+  "reason": "invented inputs"
+ },
+ {
+  "id": "test:107",
+  "flag": "suspect",
+  "reason": "cube volume ~8x too small"
+ },
+ {
+  "id": "test:108",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:109",
+  "flag": "bad_label",
+  "reason": "orbital speed written as 30 km per hour instead of per second; ~7 orders"
+ },
+ {
+  "id": "test:110",
+  "flag": "suspect",
+  "reason": "air density ~8x too high"
+ },
+ {
+  "id": "test:111",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:112",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:113",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:114",
+  "flag": "ill_posed",
+  "reason": "no defined answer"
+ },
+ {
+  "id": "test:115",
+  "flag": "bad_label",
+  "reason": "impact from deep space releases ~6e7 J/kg; rise is ~1e5 K, label 10 K"
+ },
+ {
+  "id": "test:116",
+  "flag": "bad_label",
+  "reason": "world energy use overstated ~1e6; real share is a fraction of a percent"
+ },
+ {
+  "id": "test:117",
+  "flag": "bad_label",
+  "reason": "needed wing area is several m2; label 0.43 m2"
+ },
+ {
+  "id": "test:118",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:120",
+  "flag": "suspect",
+  "reason": "\"100 kg in a ton\"; ~9x high"
+ },
+ {
+  "id": "test:121",
+  "flag": "bad_label",
+  "reason": "eye resolves ~100 km at lunar distance; label is half the Moon's face"
+ },
+ {
+  "id": "test:122",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:123",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:124",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:125",
+  "flag": "ill_posed",
+  "reason": "invented inputs"
+ },
+ {
+  "id": "test:126",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:127",
+  "flag": "suspect",
+  "reason": "both facts wrong; cloud size unspecified"
+ },
+ {
+  "id": "test:128",
+  "flag": "bad_label",
+  "reason": "particle mass ~2-3 orders too large"
+ },
+ {
+  "id": "test:129",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:130",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:131",
+  "flag": "bad_label",
+  "reason": "cube volume too large and an arithmetic slip; ~12-24x low"
+ },
+ {
+  "id": "test:132",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:133",
+  "flag": "bad_label",
+  "reason": "divides road area by car area; ~40-140x high"
+ },
+ {
+  "id": "test:134",
+  "flag": "bad_label",
+  "reason": "brick face taken as 4 sq ft; ~20x+ low"
+ },
+ {
+  "id": "test:135",
+  "flag": "bad_label",
+  "reason": "omits the 1e-6 factor; textbook answer ~1.7e8 N, label 1.6e20"
+ },
+ {
+  "id": "test:136",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:137",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:138",
+  "flag": "ill_posed",
+  "reason": "invented multiplier; unit is a density"
+ },
+ {
+  "id": "test:139",
+  "flag": "bad_label",
+  "reason": "Europe has ~5 million km of roads, not 100,000"
+ },
+ {
+  "id": "test:140",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:141",
+  "flag": "suspect",
+  "reason": "invented inputs"
+ },
+ {
+  "id": "test:142",
+  "flag": "suspect",
+  "reason": "fraction vs percent, and animal count uncertain by 2 orders"
+ },
+ {
+  "id": "test:143",
+  "flag": "bad_label",
+  "reason": "a house weighs ~1e5 kg; label 1,040"
+ },
+ {
+  "id": "test:144",
+  "flag": "suspect",
+  "reason": "garbage volumes; ~10x low for a litre jar"
+ },
+ {
+  "id": "test:145",
+  "flag": "suspect",
+  "reason": "recent counts ~2e16; label 1.2e15"
+ },
+ {
+  "id": "test:146",
+  "flag": "bad_label",
+  "reason": "about 5e10 women have lived; label uses 5.85e13"
+ },
+ {
+  "id": "test:147",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:149",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:150",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:151",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:152",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:153",
+  "flag": "bad_label",
+  "reason": "area of the 48 states given as ~16,000 acres; ~5 orders low"
+ },
+ {
+  "id": "test:154",
+  "flag": "ill_posed",
+  "reason": "invented inputs; unrelated fact text"
+ },
+ {
+  "id": "test:155",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:156",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:157",
+  "flag": "ill_posed",
+  "reason": "invented inputs"
+ },
+ {
+  "id": "test:158",
+  "flag": "bad_label",
+  "reason": "a switch needs a few newtons; label 0.01 N"
+ },
+ {
+  "id": "test:159",
+  "flag": "ill_posed",
+  "reason": "starting temperature undefined; unrelated fact text"
+ },
+ {
+  "id": "test:160",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:161",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:162",
+  "flag": "bad_label",
+  "reason": "classical formula gives a speed far above light speed"
+ },
+ {
+  "id": "test:163",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:164",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:165",
+  "flag": "bad_label",
+  "reason": "uses flux per cm2 at Earth and the electron mass; off by 20+ orders"
+ },
+ {
+  "id": "test:166",
+  "flag": "bad_label",
+  "reason": "pollination takes whole hives (tens of thousands of bees); label 20"
+ },
+ {
+  "id": "test:167",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:168",
+  "flag": "bad_label",
+  "reason": "arithmetic slip of exactly 10x"
+ },
+ {
+  "id": "test:169",
+  "flag": "ill_posed",
+  "reason": "invented inputs"
+ },
+ {
+  "id": "test:170",
+  "flag": "bad_label",
+  "reason": "arena draw taken as 1 GW; ~100x high"
+ },
+ {
+  "id": "test:171",
+  "flag": "suspect",
+  "reason": "asks per order; label is one total"
+ },
+ {
+  "id": "test:172",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:173",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:174",
+  "flag": "suspect",
+  "reason": "lawn size arbitrary; label for a very small lawn"
+ },
+ {
+  "id": "test:175",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:176",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:177",
+  "flag": "bad_label",
+  "reason": "organism count off by 15+ orders"
+ },
+ {
+  "id": "test:178",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:179",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:180",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:181",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:182",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:183",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:184",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:185",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:186",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:188",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:189",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:190",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:191",
+  "flag": "suspect",
+  "reason": "invented stock figure"
+ },
+ {
+  "id": "test:192",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:193",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:194",
+  "flag": "ill_posed",
+  "reason": "scope undefined; label is per square metre"
+ },
+ {
+  "id": "test:195",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:196",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:197",
+  "flag": "bad_label",
+  "reason": "energy per litre invented; real output ~6 orders lower"
+ },
+ {
+  "id": "test:198",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:200",
+  "flag": "suspect",
+  "reason": "reported trips cost ~10-30x less"
+ },
+ {
+  "id": "test:201",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:202",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:203",
+  "flag": "suspect",
+  "reason": "time period unspecified; fission gives ~10x less per year"
+ },
+ {
+  "id": "test:205",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:206",
+  "flag": "suspect",
+  "reason": "invented monthly figure; meaning of \"batteries\" unclear"
+ },
+ {
+  "id": "test:207",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:208",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:209",
+  "flag": "bad_label",
+  "reason": "uses world population instead of US; ~21x high"
+ },
+ {
+  "id": "test:210",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:211",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:212",
+  "flag": "bad_label",
+  "reason": "atmosphere is ~5e18 kg; label 6e10"
+ },
+ {
+  "id": "test:213",
+  "flag": "ill_posed",
+  "reason": "invented scaling; no defined answer"
+ },
+ {
+  "id": "test:214",
+  "flag": "bad_label",
+  "reason": "shoreline sand is ~5 orders more than 15 small beaches"
+ },
+ {
+  "id": "test:215",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:216",
+  "flag": "bad_label",
+  "reason": "label is one car's wear (2.6 lb); question asks the national total"
+ },
+ {
+  "id": "test:217",
+  "flag": "bad_label",
+  "reason": "atmospheric water is ~13,000 km3; label 1.9e8"
+ },
+ {
+  "id": "test:218",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:219",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:220",
+  "flag": "bad_label",
+  "reason": "assumes 7 notes per song; ~2-3 orders low"
+ },
+ {
+  "id": "test:221",
+  "flag": "ill_posed",
+  "reason": "depends on a lawn described elsewhere; label is fresh, not dried"
+ },
+ {
+  "id": "test:222",
+  "flag": "suspect",
+  "reason": "leaves per tree looks ~4-10x low"
+ },
+ {
+  "id": "test:223",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:224",
+  "flag": "bad_label",
+  "reason": "cover area taken as 1 m2; ~16x high"
+ },
+ {
+  "id": "test:225",
+  "flag": "bad_label",
+  "reason": "daily global rain on Colorado is ~200 inches; label 1.5e8"
+ },
+ {
+  "id": "test:226",
+  "flag": "bad_label",
+  "reason": "stack is tens of thousands of km; label 50 cm"
+ },
+ {
+  "id": "test:227",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:228",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:229",
+  "flag": "bad_label",
+  "reason": "a TV embodies gigajoules; label 250 J"
+ },
+ {
+  "id": "test:230",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:231",
+  "flag": "ill_posed",
+  "reason": "depends on where the sheet is; no defined answer"
+ },
+ {
+  "id": "test:232",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:233",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:234",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:235",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:236",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:237",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:238",
+  "flag": "ill_posed",
+  "reason": "yes/no question"
+ },
+ {
+  "id": "test:239",
+  "flag": "bad_label",
+  "reason": "arithmetic slip of exactly 10x"
+ },
+ {
+  "id": "test:240",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:241",
+  "flag": "bad_label",
+  "reason": "racket count ~25x too high"
+ },
+ {
+  "id": "test:242",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:243",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:244",
+  "flag": "ill_posed",
+  "reason": "invented inputs"
+ },
+ {
+  "id": "test:245",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:246",
+  "flag": "bad_label",
+  "reason": "string mass per length ~16x too small; tension is ~70 N"
+ },
+ {
+  "id": "test:247",
+  "flag": "bad_label",
+  "reason": "label is a per-microlitre difference in a wrong unit"
+ },
+ {
+  "id": "test:248",
+  "flag": "bad_label",
+  "reason": "a diatom cell weighs nanograms; label 0.78 lb"
+ },
+ {
+  "id": "test:249",
+  "flag": "bad_label",
+  "reason": "interbreeding worked across 500,000+ years; label 8,000"
+ },
+ {
+  "id": "test:250",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:251",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:252",
+  "flag": "suspect",
+  "reason": "counts ~60 feature films; \"every production\" is far more"
+ },
+ {
+  "id": "test:253",
+  "flag": "ill_posed",
+  "reason": "\"how big\" undefined; label is a number of levels"
+ },
+ {
+  "id": "test:254",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:255",
+  "flag": "suspect",
+  "reason": "trees per ton looks ~8x low"
+ },
+ {
+  "id": "test:256",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:257",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:258",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:259",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:260",
+  "flag": "bad_label",
+  "reason": "a glass at 4 ppm holds ~3e19 fluoride ions; label 6e13"
+ },
+ {
+  "id": "test:261",
+  "flag": "suspect",
+  "reason": "arithmetic slip of 10x; chain construction unclear"
+ },
+ {
+  "id": "test:262",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:263",
+  "flag": "bad_label",
+  "reason": "label is the continent's total; question asks per person"
+ },
+ {
+  "id": "test:264",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:265",
+  "flag": "bad_label",
+  "reason": "label is one phone; question asks all phones (~9 orders)"
+ },
+ {
+  "id": "test:266",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:267",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:268",
+  "flag": "ill_posed",
+  "reason": "invented inputs; fraction/percent unclear"
+ },
+ {
+  "id": "test:269",
+  "flag": "bad_label",
+  "reason": "nuclear density is ~2e14 g/cc; label 3,806"
+ },
+ {
+  "id": "test:270",
+  "flag": "suspect",
+  "reason": "cumulative doctorates look ~5-10x fewer"
+ },
+ {
+  "id": "test:271",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:272",
+  "flag": "bad_label",
+  "reason": "Martian erosion works over millions of years; label 10 years"
+ },
+ {
+  "id": "test:274",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:275",
+  "flag": "ill_posed",
+  "reason": "\"a container\" undefined"
+ },
+ {
+  "id": "test:276",
+  "flag": "bad_label",
+  "reason": "label is one person's volume; all humanity is ~5e8 m3"
+ },
+ {
+  "id": "test:278",
+  "flag": "ill_posed",
+  "reason": "time-dependent; not a defined quantity"
+ },
+ {
+  "id": "test:279",
+  "flag": "bad_label",
+  "reason": "net worth overstated 10x"
+ },
+ {
+  "id": "test:280",
+  "flag": "bad_label",
+  "reason": "2^300 exceeds everyone who ever lived by ~80 orders"
+ },
+ {
+  "id": "test:281",
+  "flag": "suspect",
+  "reason": "both facts wrong by 3-4 orders, net ~10x"
+ },
+ {
+  "id": "test:282",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:283",
+  "flag": "bad_label",
+  "reason": "world tree count ~2-3 orders too low"
+ },
+ {
+  "id": "test:284",
+  "flag": "bad_label",
+  "reason": "cooling 400 mL by ~17 degrees is ~7,000 cal; label 40"
+ },
+ {
+  "id": "test:285",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:286",
+  "flag": "ill_posed",
+  "reason": "invented inputs"
+ },
+ {
+  "id": "test:287",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:288",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:289",
+  "flag": "suspect",
+  "reason": "pigment share by volume looks ~5x high"
+ },
+ {
+  "id": "test:290",
+  "flag": "bad_label",
+  "reason": "label is a global total from exhaled CO2; per person is a few m3"
+ },
+ {
+  "id": "test:291",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:292",
+  "flag": "bad_label",
+  "reason": "assumes 3 per household; ~30-60x high"
+ },
+ {
+  "id": "test:293",
+  "flag": "bad_label",
+  "reason": "daily global rain fills ~5e8 pools; label 120"
+ },
+ {
+  "id": "test:294",
+  "flag": "suspect",
+  "reason": "interconnects are tens of atoms across"
+ },
+ {
+  "id": "test:295",
+  "flag": "bad_label",
+  "reason": "local stellar density is ~0.004 per cubic light year; label 1.4e7"
+ },
+ {
+  "id": "test:296",
+  "flag": "bad_label",
+  "reason": "animal count far too low; includes human deaths"
+ },
+ {
+  "id": "test:297",
+  "flag": "suspect",
+  "reason": "capacity and area facts off; ~5-20x"
+ },
+ {
+  "id": "test:298",
+  "flag": "ill_posed",
+  "reason": "invented inputs"
+ },
+ {
+  "id": "test:299",
+  "flag": "bad_label",
+  "reason": "density given per m2 but labelled per km2; 6 orders"
+ },
+ {
+  "id": "test:300",
+  "flag": "ill_posed",
+  "reason": "not a defined quantity"
+ },
+ {
+  "id": "test:301",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:302",
+  "flag": "ill_posed",
+  "reason": "no defined quantity"
+ },
+ {
+  "id": "test:303",
+  "flag": "ill_posed",
+  "reason": "question text is a name only"
+ },
+ {
+  "id": "test:304",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:305",
+  "flag": "ill_posed",
+  "reason": "invented inputs; no defined answer"
+ },
+ {
+  "id": "test:306",
+  "flag": "ill_posed",
+  "reason": "premise false; invented inputs"
+ },
+ {
+  "id": "test:307",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:308",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:309",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:310",
+  "flag": "ill_posed",
+  "reason": "invented inputs"
+ },
+ {
+  "id": "test:311",
+  "flag": "suspect",
+  "reason": "published estimates are 10x+ higher"
+ },
+ {
+  "id": "test:312",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:313",
+  "flag": "bad_label",
+  "reason": "counts one second of current, not a day; ~5 orders low"
+ },
+ {
+  "id": "test:314",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:315",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:316",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:317",
+  "flag": "ill_posed",
+  "reason": "\"our city\" undefined; label uses a state's lane miles"
+ },
+ {
+  "id": "test:318",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:319",
+  "flag": "suspect",
+  "reason": "hand force vs force at the tip unclear"
+ },
+ {
+  "id": "test:320",
+  "flag": "bad_label",
+  "reason": "24 cm over the globe is ~29,000 cubic miles; label 1.9e8"
+ },
+ {
+  "id": "test:321",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:322",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:323",
+  "flag": "bad_label",
+  "reason": "a resurfacing collects on the order of a thousand pounds; label 20"
+ },
+ {
+  "id": "test:324",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:325",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:326",
+  "flag": "ill_posed",
+  "reason": "no physical answer"
+ },
+ {
+  "id": "test:327",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:328",
+  "flag": "ill_posed",
+  "reason": "\"how loud\" undefined; label is a count"
+ },
+ {
+  "id": "test:329",
+  "flag": "suspect",
+  "reason": "per-film pay implies ~10x more per hour"
+ },
+ {
+  "id": "test:330",
+  "flag": "bad_label",
+  "reason": "particle size facts garbage; chain is millions of km, label 4e-14"
+ },
+ {
+  "id": "test:331",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:332",
+  "flag": "suspect",
+  "reason": "hoop circumference ~5x too small; hall undefined"
+ },
+ {
+  "id": "test:333",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:334",
+  "flag": "ill_posed",
+  "reason": "invented inputs"
+ },
+ {
+  "id": "test:335",
+  "flag": "bad_label",
+  "reason": "uses volume ratio; linear magnification is ~1e17, label 3e59"
+ },
+ {
+  "id": "test:336",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:337",
+  "flag": "bad_label",
+  "reason": "ever-lived count overstated ~60x"
+ },
+ {
+  "id": "test:338",
+  "flag": "bad_label",
+  "reason": "atmospheric oxygen lasts thousands of years; label 1.8"
+ },
+ {
+  "id": "test:339",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:340",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:341",
+  "flag": "bad_label",
+  "reason": "a home holds tens or hundreds of thousands of items; label 200"
+ },
+ {
+  "id": "test:342",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:343",
+  "flag": "bad_label",
+  "reason": "marine animals displace ~0.1 mm of sea level; label 740 m"
+ },
+ {
+  "id": "test:344",
+  "flag": "suspect",
+  "reason": "chitin share overstated; label a mass, question a count"
+ },
+ {
+  "id": "test:345",
+  "flag": "bad_label",
+  "reason": "label is dollars per person; question asks a percentage of the deficit"
+ },
+ {
+  "id": "test:346",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:347",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:348",
+  "flag": "suspect",
+  "reason": "counts one preprint server only"
+ },
+ {
+  "id": "test:349",
+  "flag": "ill_posed",
+  "reason": "no defined quantity"
+ },
+ {
+  "id": "test:350",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:351",
+  "flag": "ill_posed",
+  "reason": "pond size undefined; invented rate"
+ },
+ {
+  "id": "test:353",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:354",
+  "flag": "bad_label",
+  "reason": "treats a block as 10 minutes on one PC; real answer ~13 orders longer"
+ },
+ {
+  "id": "test:355",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:356",
+  "flag": "suspect",
+  "reason": "time period and \"wasted\" undefined"
+ },
+ {
+  "id": "test:357",
+  "flag": "ill_posed",
+  "reason": "no physical basis"
+ },
+ {
+  "id": "test:358",
+  "flag": "bad_label",
+  "reason": "assumes 7 notes per song; ~2-3 orders low"
+ },
+ {
+  "id": "test:359",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:360",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:361",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:362",
+  "flag": "ill_posed",
+  "reason": "drain rate undefined; volume fact ~8x low"
+ },
+ {
+  "id": "test:363",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:364",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:365",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:366",
+  "flag": "bad_label",
+  "reason": "hurricane-force winds are ~1e5 m/h; label 3e7"
+ },
+ {
+  "id": "test:367",
+  "flag": "bad_label",
+  "reason": "product count overstated ~4 orders"
+ },
+ {
+  "id": "test:368",
+  "flag": "bad_label",
+  "reason": "uses land-area share; ~20-30x low"
+ },
+ {
+  "id": "test:369",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:370",
+  "flag": "ill_posed",
+  "reason": "invented rate; real process is geological and not a single number"
+ },
+ {
+  "id": "test:371",
+  "flag": "ill_posed",
+  "reason": "the Moon never becomes invisible; unrelated distance fact"
+ },
+ {
+  "id": "test:372",
+  "flag": "bad_label",
+  "reason": "chickens and roads go back thousands of years; label 109"
+ },
+ {
+  "id": "test:373",
+  "flag": "bad_label",
+  "reason": "label is ~2,000 times the Earth's surface"
+ },
+ {
+  "id": "test:374",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:375",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:376",
+  "flag": "suspect",
+  "reason": "quantity loosely defined; looks ~10x low"
+ },
+ {
+  "id": "test:377",
+  "flag": "suspect",
+  "reason": "share of songs looks 10x+ low"
+ },
+ {
+  "id": "test:378",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:379",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:381",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:382",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:383",
+  "flag": "ill_posed",
+  "reason": "time and insulation undefined; label is a temperature difference"
+ },
+ {
+  "id": "test:384",
+  "flag": "suspect",
+  "reason": "both facts wrong; ~5-50x low"
+ },
+ {
+  "id": "test:385",
+  "flag": "ill_posed",
+  "reason": "unrelated fact text; no defined answer"
+ },
+ {
+  "id": "test:386",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:387",
+  "flag": "ill_posed",
+  "reason": "quantity undefined"
+ },
+ {
+  "id": "test:388",
+  "flag": "suspect",
+  "reason": "invented forces"
+ },
+ {
+  "id": "test:389",
+  "flag": "bad_label",
+  "reason": "flake area ~40x too large"
+ },
+ {
+  "id": "test:390",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:391",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:392",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:393",
+  "flag": "suspect",
+  "reason": "\"our county\" undefined"
+ },
+ {
+  "id": "test:394",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:395",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:396",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:397",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:398",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:399",
+  "flag": "bad_label",
+  "reason": "a water molecule is 3e-23 g; label 3e-17"
+ },
+ {
+  "id": "test:400",
+  "flag": "ill_posed",
+  "reason": "\"compare\" undefined (ratio or difference)"
+ },
+ {
+  "id": "test:401",
+  "flag": "ill_posed",
+  "reason": "no defined quantity"
+ },
+ {
+  "id": "test:402",
+  "flag": "bad_label",
+  "reason": "key fact missing; real count is millions"
+ },
+ {
+  "id": "test:403",
+  "flag": "suspect",
+  "reason": "mountain volume and truck size both uncertain; ~50x"
+ },
+ {
+  "id": "test:404",
+  "flag": "suspect",
+  "reason": "ignores geometry and albedo; ~5-8x low"
+ },
+ {
+  "id": "test:405",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:406",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:409",
+  "flag": "ill_posed",
+  "reason": "invented inputs"
+ },
+ {
+  "id": "test:410",
+  "flag": "bad_label",
+  "reason": "uses full mass-energy; fission yield is ~1000x less"
+ },
+ {
+  "id": "test:411",
+  "flag": "bad_label",
+  "reason": "rounding errors nearly cancel; label assumes a steady gain"
+ },
+ {
+  "id": "test:412",
+  "flag": "ill_posed",
+  "reason": "no physical basis"
+ },
+ {
+  "id": "test:413",
+  "flag": "bad_label",
+  "reason": "density written per m3 instead of per cm3; 6 orders"
+ },
+ {
+  "id": "test:414",
+  "flag": "ill_posed",
+  "reason": "invented inputs; quantity unclear"
+ },
+ {
+  "id": "test:415",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:416",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:417",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:418",
+  "flag": "suspect",
+  "reason": "counts properties, not households and sets; ~8-10x low"
+ },
+ {
+  "id": "test:419",
+  "flag": "bad_label",
+  "reason": "lake volume ~6 orders too small"
+ },
+ {
+  "id": "test:420",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:421",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:422",
+  "flag": "suspect",
+  "reason": "both facts blank"
+ },
+ {
+  "id": "test:423",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:424",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:425",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:426",
+  "flag": "ill_posed",
+  "reason": "threshold for \"red\" undefined; ocean volume wrong"
+ },
+ {
+  "id": "test:427",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:429",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:430",
+  "flag": "suspect",
+  "reason": "pieces per box ~20x too low; unit unclear"
+ },
+ {
+  "id": "test:432",
+  "flag": "suspect",
+  "reason": "food calories written as cal; a strict reading is 1000x off"
+ },
+ {
+  "id": "test:433",
+  "flag": "suspect",
+  "reason": "published estimate ~6x higher"
+ },
+ {
+  "id": "test:434",
+  "flag": "ill_posed",
+  "reason": "instantaneous count undefined"
+ },
+ {
+  "id": "test:435",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:436",
+  "flag": "ill_posed",
+  "reason": "invented flow figure"
+ },
+ {
+  "id": "test:437",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:438",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:439",
+  "flag": "bad_label",
+  "reason": "extracted volume fact ~4 orders too small; real share ~2%"
+ },
+ {
+  "id": "test:440",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:441",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:442",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:443",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:444",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:445",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:447",
+  "flag": "bad_label",
+  "reason": "red cells take 4-8 weeks to recover; label 2 days"
+ },
+ {
+  "id": "test:448",
+  "flag": "bad_label",
+  "reason": "label exceeds the Earth's land area; ~2.5 orders high"
+ },
+ {
+  "id": "test:449",
+  "flag": "bad_label",
+  "reason": "label is a leaf count; question asks a mass"
+ },
+ {
+  "id": "test:450",
+  "flag": "ill_posed",
+  "reason": "invented share"
+ },
+ {
+  "id": "test:451",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:452",
+  "flag": "suspect",
+  "reason": "published equivalence gives ~6x fewer years"
+ },
+ {
+  "id": "test:453",
+  "flag": "bad_label",
+  "reason": "US annual vehicle miles fact ~5 orders too small"
+ },
+ {
+  "id": "test:455",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:456",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:457",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:458",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:459",
+  "flag": "ill_posed",
+  "reason": "invented inputs"
+ },
+ {
+  "id": "test:460",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:461",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:462",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:463",
+  "flag": "bad_label",
+  "reason": "scaled by volume ratio; correct scaled height is ~4e-8 km"
+ },
+ {
+  "id": "test:464",
+  "flag": "bad_label",
+  "reason": "uses rotation speed instead of orbital speed; ~60x low"
+ },
+ {
+  "id": "test:465",
+  "flag": "ill_posed",
+  "reason": "invented inputs"
+ },
+ {
+  "id": "test:466",
+  "flag": "bad_label",
+  "reason": "label is one cell's area; all cells cover ~1,600 m2"
+ },
+ {
+  "id": "test:467",
+  "flag": "bad_label",
+  "reason": "thermal energy is ~1e5 J/kg, giving ~500 m/s; label 4"
+ },
+ {
+  "id": "test:468",
+  "flag": "bad_label",
+  "reason": "a gram of DNA is ~3e11 m long; label 0.83 cm"
+ },
+ {
+  "id": "test:469",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:470",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:471",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:472",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:473",
+  "flag": "ill_posed",
+  "reason": "garbled question"
+ },
+ {
+  "id": "test:474",
+  "flag": "suspect",
+  "reason": "per-person figure; question reads as a total"
+ },
+ {
+  "id": "test:475",
+  "flag": "ill_posed",
+  "reason": "garbled; label is a length"
+ },
+ {
+  "id": "test:476",
+  "flag": "suspect",
+  "reason": "cost per day fact ~5-40x low"
+ },
+ {
+  "id": "test:477",
+  "flag": "ill_posed",
+  "reason": "invented inputs"
+ },
+ {
+  "id": "test:478",
+  "flag": "bad_label",
+  "reason": "\"a ton is 100 pounds\"; 20x high"
+ },
+ {
+  "id": "test:479",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:480",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:481",
+  "flag": "suspect",
+  "reason": "link length taken as a full sheet"
+ },
+ {
+  "id": "test:482",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:483",
+  "flag": "bad_label",
+  "reason": "tank mass taken as 183 kg instead of ~46 tonnes"
+ },
+ {
+  "id": "test:484",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:486",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:487",
+  "flag": "bad_label",
+  "reason": "drop volume ~28x too small"
+ },
+ {
+  "id": "test:488",
+  "flag": "ill_posed",
+  "reason": "quantity undefined"
+ },
+ {
+  "id": "test:489",
+  "flag": "suspect",
+  "reason": "peak vs sustained output differ ~15x"
+ },
+ {
+  "id": "test:491",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:492",
+  "flag": "ill_posed",
+  "reason": "invented inputs"
+ },
+ {
+  "id": "test:493",
+  "flag": "bad_label",
+  "reason": "beard mass taken as 3 mg; ~3-4 orders low"
+ },
+ {
+  "id": "test:494",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:495",
+  "flag": "suspect",
+  "reason": "figure is for hot water, not air"
+ },
+ {
+  "id": "test:496",
+  "flag": "bad_label",
+  "reason": "a 10 mg animal has ~1e7 cells; label 100"
+ },
+ {
+  "id": "test:497",
+  "flag": "bad_label",
+  "reason": "packs cars bumper to bumper on one lane; ~6-40x high"
+ },
+ {
+  "id": "test:498",
+  "flag": "bad_label",
+  "reason": "sponge capacity given in cubic km; ~11 orders off"
+ },
+ {
+  "id": "test:500",
+  "flag": "suspect",
+  "reason": "invented launch speed; looks ~5x high"
+ },
+ {
+  "id": "test:501",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:502",
+  "flag": "bad_label",
+  "reason": "tree count and growth per tree both far too high; ~3 orders"
+ },
+ {
+  "id": "test:503",
+  "flag": "ill_posed",
+  "reason": "invented ratio"
+ },
+ {
+  "id": "test:504",
+  "flag": "suspect",
+  "reason": "book count looks ~10x low"
+ },
+ {
+  "id": "test:505",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:506",
+  "flag": "ill_posed",
+  "reason": "invented inputs"
+ },
+ {
+  "id": "test:507",
+  "flag": "suspect",
+  "reason": "invented average sizes"
+ },
+ {
+  "id": "test:508",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:509",
+  "flag": "ill_posed",
+  "reason": "not a question with a defined answer"
+ },
+ {
+  "id": "test:510",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:511",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:513",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:514",
+  "flag": "suspect",
+  "reason": "a fresh body needs only a few kg"
+ },
+ {
+  "id": "test:515",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:516",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:517",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:518",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:519",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:520",
+  "flag": "bad_label",
+  "reason": "counts heating only, not the latent heat; ~13x low"
+ },
+ {
+  "id": "test:521",
+  "flag": "suspect",
+  "reason": "published estimates for real cities are higher"
+ },
+ {
+  "id": "test:522",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:523",
+  "flag": "ill_posed",
+  "reason": "invented inputs; no defined answer"
+ },
+ {
+  "id": "test:524",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:525",
+  "flag": "bad_label",
+  "reason": "cell mass ~11x too small"
+ },
+ {
+  "id": "test:526",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:527",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:528",
+  "flag": "bad_label",
+  "reason": "starlight delivers ~1e-6 W per m2; label 2.8e10"
+ },
+ {
+  "id": "test:529",
+  "flag": "suspect",
+  "reason": "speed taken as 150 km/h; real voyages take ~5x longer"
+ },
+ {
+  "id": "test:530",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:531",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:533",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:534",
+  "flag": "bad_label",
+  "reason": "label is the planet's figure; a person's is ~1e11"
+ },
+ {
+  "id": "test:535",
+  "flag": "bad_label",
+  "reason": "area fact 27.7 km2; geometry needs ~1,000 km, label 3 km"
+ },
+ {
+  "id": "test:536",
+  "flag": "bad_label",
+  "reason": "counts one team's 82 games at 100 shots; league total is ~30x more"
+ },
+ {
+  "id": "test:537",
+  "flag": "bad_label",
+  "reason": "textbook answer ~3 m (sound delay); label uses the light delay"
+ },
+ {
+  "id": "test:538",
+  "flag": "ill_posed",
+  "reason": "label is a pressure, not an amount of air"
+ },
+ {
+  "id": "test:539",
+  "flag": "bad_label",
+  "reason": "the world has over a billion buildings; label 1e7"
+ },
+ {
+  "id": "test:540",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:541",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:542",
+  "flag": "bad_label",
+  "reason": "particle volume ~14 orders too large; real count ~1e8"
+ },
+ {
+  "id": "test:543",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:544",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:545",
+  "flag": "ill_posed",
+  "reason": "nonsense units"
+ },
+ {
+  "id": "test:546",
+  "flag": "suspect",
+  "reason": "counterfactual; simple population scaling"
+ },
+ {
+  "id": "test:547",
+  "flag": "ill_posed",
+  "reason": "quantity undefined; energy fact far off"
+ },
+ {
+  "id": "test:548",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:549",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:550",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:551",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:552",
+  "flag": "suspect",
+  "reason": "looks ~5x low"
+ },
+ {
+  "id": "test:553",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:554",
+  "flag": "ok",
+  "reason": ""
+ },
+ {
+  "id": "test:555",
+  "flag": "bad_label",
+  "reason": "the Sun's mean density is 1.4 g/cc; label 1.4e9"
+ },
+ {
+  "id": "test:556",
+  "flag": "ok",
+  "reason": ""
+ }
+]

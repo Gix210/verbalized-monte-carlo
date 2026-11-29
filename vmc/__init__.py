@@ -4,4 +4,4 @@ from .model import VMCModel
 from .quantiles import QuantileDist
 
 __all__ = ["VMCModel", "QuantileDist", "simulate", "sensitivity"]
-__version__ = "0.1.0"
+__version__ = "0.2.0"
