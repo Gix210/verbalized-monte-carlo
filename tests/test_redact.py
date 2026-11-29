@@ -13,15 +13,15 @@ import redact_cache as R  # noqa: E402
 from vmc.elicit import extract_json  # noqa: E402
 
 QUESTIONS = ["How many gizmos does a sprocket factory ship in one ordinary year?",
-             "What is the total mass of all the doodads in a hangar?", "Weight of a typical thingamajig?", "Why?"]
+             "Roughly what would every doodad stored inside one hangar weigh together?", "Weight of a typical thingamajig?", "Why?"]
 GRAMS = R.ngrams_of(QUESTIONS)
 Q5 = '{"5": 1, "25": 2, "50": 3, "75": 4, "95": 5}'
 
 
 def test_words_split_on_everything_that_is_not_a_letter_or_digit():
     assert [w for w, _, _ in R.words("Mass_of all-the DOODADS (in a hangar)!")] == "mass of all the doodads in a hangar".split()
-    assert R.runs("the total mass_of_all the doodads in a barn", GRAMS) == [(0, 38)]     # nine words in a row; case and _ ignored
-    assert R.runs("a total mass of all the widgets", GRAMS) == []                        # five in a row is not enough
+    assert R.blank("Would every_doodad STORED inside one hangar weigh more", GRAMS) == (f"{R.MARK} more", 1)   # case and _ ignored
+    assert R.runs("what would every doodad stored outside", GRAMS) == []                 # five in a row is not enough
 
 
 def test_a_restated_question_is_blanked_and_the_answer_is_untouched():
@@ -34,10 +34,10 @@ def test_a_restated_question_is_blanked_and_the_answer_is_untouched():
 
 
 def test_descriptions_are_blanked_but_names_numbers_and_formulas_never_change():
-    answer = {"variables": [{"name": "doodad_mass", "description": "Total mass of all the doodads in a hangar, in kg",
+    answer = {"variables": [{"name": "doodad_mass", "description": "What would every doodad stored inside one hangar weigh, in kg",
                              "unit": "kg", "lower_bound": 0, "quantiles": json.loads(Q5)}],
               "formula": "doodad_mass * 2", "correlations": [{"a": "x", "b": "y", "spearman": 0.3,
-                                                              "reason": "both follow the total mass of all the doodads"}],
+                                                              "reason": "both follow what would every doodad stored inside one"}],
               "answer_quantiles": json.loads(Q5)}
     reply = "```json\n" + json.dumps(answer, indent=2) + "\n```"
     out, info = R.redact_reply(reply, GRAMS)
@@ -48,8 +48,8 @@ def test_descriptions_are_blanked_but_names_numbers_and_formulas_never_change():
 
 
 def test_question_words_in_a_name_are_reported_not_edited():
-    answer = {"variables": [{"name": "total_mass_of_all_the_doodads", "quantiles": json.loads(Q5)}],
-              "formula": "total_mass_of_all_the_doodads", "answer_quantiles": json.loads(Q5)}
+    answer = {"variables": [{"name": "every_doodad_stored_inside_one_hangar", "quantiles": json.loads(Q5)}],
+              "formula": "every_doodad_stored_inside_one_hangar", "answer_quantiles": json.loads(Q5)}
     recs = [{"key": "k" * 64, "response": json.dumps(answer), "meta": {}}]
     out, report = R.redact_cache(recs, GRAMS)
     assert out[0]["response"] == recs[0]["response"] and report["left_over"] == 2 and report["left_over_keys"] == ["k" * 12]
@@ -86,7 +86,7 @@ def test_a_reply_without_an_answer_is_still_cleaned():
 def test_whole_cache_report_and_file_scan(tmp_path):
     clean = {"key": "a" * 64, "response": f'Fine.\n{{"quantiles": {Q5}}}', "meta": {"served_model": "m"}, "sample_index": 0}
     dirty = {"key": "b" * 64, "meta": {"served_model": "m"}, "sample_index": 0,
-             "response": f'What is the total mass of all the doodads in a hangar? Let me think.\n{{"quantiles": {Q5}}}'}
+             "response": f'Roughly what would every doodad stored inside one hangar weigh together? Let me think.\n{{"quantiles": {Q5}}}'}
     out, report = R.redact_cache([clean, dirty], GRAMS)
     assert out[0] == clean and out[1]["meta"] == {"served_model": "m", "redacted_passages": 1}
     assert (report["replies"], report["replies_changed"], report["passages_in_prose"], report["left_over"]) == (2, 1, 1, 0)

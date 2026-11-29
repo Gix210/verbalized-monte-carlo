@@ -26,7 +26,7 @@ Prior work sets the bar. On Fermi-style problems, LLM intervals are badly overco
 
 - Model `claude-sonnet-5-5` through the Anthropic Messages API, one user turn per call.
 - Sampling: the API no longer accepts a `temperature` argument (SDK 2.14, API version 2026-10-21). Every call is one draw at the model's default sampling. There is no "T=0".
-- Thinking and effort are left at the API defaults, which for this model are adaptive thinking at effort `high`. With adaptive thinking the model decides for itself whether to reason privately before it answers. `max_tokens` is 16,000 so that thinking cannot cut a reply short. **What the defaults did in the pilot:** no private reasoning at all (0 thinking tokens in 40 calls). The model reasoned in the open instead: every direct reply (3 point, 19 quantile) carried a few sentences of working before its JSON, although the system prompt asks for JSON only, and so did 6 of the 18 decomposition replies.
+- Thinking and effort are left at the API defaults, which for this model are adaptive thinking at effort `high`. With adaptive thinking the model decides for itself whether to reason privately before it answers. `max_tokens` is 16,000 so that thinking cannot cut a reply short. **What the defaults did in the pilot:** no private reasoning at all (0 thinking tokens in 40 calls). The model reasoned in the open instead: every direct reply (3 point, 19 quantile) carried a few sentences of working before its JSON, although the system prompt asks for JSON only, and so did 6 of the 18 decomposition replies. **In the main run:** hidden thinking in 8% to 20% of calls depending on the kind of call (10% of all output tokens), and working in plain text before the JSON in 91% of the direct-quantile replies, 83% of the point replies and 54% of the decomposition replies (`scripts/reply_stats.py`).
 - No fallback to another model. A refusal is a failed forecast.
 - The served model id, stop reason and token counts are stored with every reply. A change of served model id during the run is reported.
 - Route: a request is sent either directly or through the Message Batches API (`eval/batch.py`). Both routes use the same model and the same request body, built by one function. A batch is answered within a day instead of at once and is billed at half price. Every stored reply records its route. With batches, the one fresh attempt after an invalid reply goes out in a second round, after the first replies are in.
@@ -117,12 +117,22 @@ A 20% accuracy gain will almost always be detected. A 10% gain will be detected 
 
 ## Deviations
 
-Changes made after the pilot. Both were made on 2026-11-29, before any forecast for an evaluation item existed, and both come from pilot questions that are not in the dataset.
+Changes made after the pilot. D1 to D3 were made on 2026-11-29 before any forecast for an evaluation item existed; D1 and D2 come from pilot questions that are not in the dataset. D4 was made after the run and touches stored text only. No rule of the analysis was changed after the forecasts existed.
 
 | # | change | reason |
 |---|---|---|
 | D1 | The parser takes the last JSON object in a reply. Before, it took everything from the first `{` to the last `}` and rejected the reply if that was not one JSON document. | One pilot reply (direct quantiles) gave its answer, noticed that its 25th percentile was above its median, wrote "Correction" and gave the answer again. The parser saw two objects, rejected the reply and spent a second call. The reply had a JSON object, so by the rule above it was valid, and the answer the model ended on was plain to read. Left alone, this would turn self-corrected answers into failed forecasts for a reason unrelated to forecast quality, in whichever method corrects itself more often. Every reply the old parser read is read exactly as before (checked on all 40 pilot replies, `tests/test_pilot_findings.py`). |
 | D2 | Wording only: the plan said the model "reasons privately before every answer". The settings did not change; the description did. | The pilot showed no private reasoning and open reasoning instead (see "Model and request settings"). How H1 is to be read was reworded to match. |
+| D3 | The run script got a spending limit (`--max-cost-usd`), and the main run was started with a limit of US$45. | Protection against a cost overrun. The limit stops a run and changes no forecast. It was not reached (the run cost about US$36). |
+| D4 | Before publication, passages in the stored replies that repeat six or more consecutive words of a dataset question were replaced by `[...]` (250 of 5,829 replies; `scripts/redact_cache.py`). | The dataset's text is not ours to redistribute, and a model often restates its question. Only free text was edited. The forecasts rebuilt from the redacted replies are identical to those of the raw run (`scripts/compare_forecasts.py`), and the analysis uses them. |
+
+## Run record
+
+- Pilot: 2026-11-29, 40 calls, US$0.20.
+- Main run: 2026-11-29, 13:40 to 14:34 UTC, standard route (not batches), code at commit `ef65022`, 8 requests at a time. 5,668 first requests and 161 second attempts, 5,829 replies, all from `claude-sonnet-5-5`, all ended normally. 2,681,703 input tokens and 3,057,102 output tokens, about US$36 at list price.
+- Valid forecasts out of 436: point 436, direct quantiles 435, direct ensemble 435, VMC 423, VMC ensemble 431. Every invalid one has the same cause: a quantile at or below its lower bound.
+- The analysis was run once, on the same day, and is reported as it came out (`results/report_sonnet.md`). An independent recomputation of H1 that shares no code with the analysis script gives the same verdict (`scripts/recheck_h1.py`).
+- Result: H1 = +0.086, 95% CI [-0.005, +0.188]. No difference detected; all five readings agree.
 
 ## Amendments of 2026-11-29 (before any forecast)
 

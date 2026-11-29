@@ -95,3 +95,20 @@ def test_pilot_replies_all_parse_and_none_used_hidden_thinking():
     with_reasoning = sum(r["response"].find("{") > 20 for r in recs)
     assert with_reasoning == 28                                          # most replies argue in plain text before the JSON
     assert np.isfinite([r["meta"]["output_tokens"] for r in recs]).all()
+
+
+def test_reply_statistics_of_the_pilot():
+    import sys
+
+    sys.path.insert(0, str(PILOT.parents[1] / "scripts"))
+    import reply_stats
+
+    if not PILOT.exists():
+        pytest.skip("pilot cache not present")
+    s = reply_stats.stats(PILOT)
+    assert (s["replies"], s["second_attempts"], s["thinking_tokens"], s["replies_with_redacted_passages"]) == (40, 1, 0, 0)
+    kinds = s["by_kind"]
+    assert {k: v["replies"] for k, v in kinds.items()} == {"decomposition": 18, "direct quantiles": 19, "point": 3}
+    assert kinds["direct quantiles"]["share_with_text_before_the_answer"] == 1.0
+    assert kinds["decomposition"]["share_with_text_before_the_answer"] == pytest.approx(6 / 18, abs=1e-3)
+    assert reply_stats.kind("I cannot answer that.") == "no answer"

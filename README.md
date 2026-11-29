@@ -4,19 +4,52 @@ VMC asks an LLM to break a numeric question into input quantities and give 5 qua
 
 This repo treats VMC as a hypothesis to test rather than a product to ship. The question is whether decomposition plus simulation gives better-calibrated uncertainty than asking the model for an interval directly, once both are recalibrated. Prior work shows LLM intervals on Fermi problems are badly overconfident and that conformal recalibration repairs much of that (Epstein et al., 2025). Recalibrated direct elicitation is therefore the bar to beat.
 
+## Result
+
+**VMC did not beat asking the model directly.** On 326 Fermi questions, with `claude-sonnet-5-5` and both methods recalibrated, the preregistered contrast H1 (mean CRPS of VMC minus mean CRPS of direct elicitation; negative would favor VMC) is **+0.086, 95% CI [-0.005, +0.188]**. By the rule fixed before any forecast existed, that is "no difference detected". The estimate itself points against VMC, and the interval rules out a VMC advantage of more than about 1%.
+
+| on the 326 test questions | direct quantiles | VMC |
+|---|---|---|
+| mean CRPS after recalibration (lower is better) | 0.471 | 0.557 |
+| mean CRPS before recalibration | 0.489 | 0.601 |
+| 90% intervals that contained the answer, before recalibration | 61% | 49% |
+| same, after recalibration | 96% | 94% |
+| median width of the 90% interval, before recalibration (orders of magnitude) | 1.05 | 0.70 |
+| questions without a usable forecast | 1 | 8 |
+| questions on which the method scored better | 190 | 136 |
+
+What the run shows:
+
+1. **Decomposing made the model more overconfident, not less.** VMC's raw 90% intervals were a third narrower and contained the answer 49% of the time against 61% (S1: -0.12 [-0.17, -0.07], Holm-adjusted p = 0.0007). The simulation is not what narrows them. The model's own quantiles for the answer, given in the same reply after it had decomposed, were just as narrow, and simulation against that own combination shows no difference (H6: -0.010 [-0.030, +0.005]).
+2. **Recalibration is what repairs coverage, for both methods.** A two-parameter correction fitted on 110 separate questions brings 90% coverage to 96% and 94%. This agrees with Epstein et al. (2025). Once both are corrected, VMC has no edge left.
+3. **VMC fails more often, and that is most of its deficit.** 13 of 436 decompositions were unusable, all for one reason: the model gave a quantile of zero (or below the stated lower bound) for an input, which a method working in log space cannot use. Every test question is scored, and a failed forecast gets a wide fallback, so the 9 test questions on which either method failed account for 64% of the H1 gap. On the 317 questions both methods answered the difference is +0.031 [-0.041, +0.091]. That is still no advantage.
+4. **Stated correlations did nothing measurable** (H3: +0.0001 [-0.0006, +0.0008]). Only 26% of the decompositions stated any.
+5. **Pooling five runs helps VMC a little**, mostly by failing less often (H4: -0.052 [-0.137, +0.002]), and still does not beat pooled direct elicitation (H5: +0.030 [-0.046, +0.098]).
+6. All five preregistered readings of H1 give the same verdict (all items, items both methods answered, complete case, piecewise tails, without the doubtful answers). Nothing in the exploratory split by number of facts suggests that VMC helps on deeper problems, but only 27 test questions have four or more facts.
+
+Limits that matter for reading this:
+
+- **One model, one dataset, mostly shallow questions.** 231 of the 326 test questions need only two facts, which leaves little for a simulation to combine.
+- **The direct baseline is not a gut answer.** In 91% of the direct-quantile replies the model wrote out some working before its JSON, often a small decomposition of its own, although it is asked for JSON only. Hidden thinking was used in 8% to 20% of calls, depending on the kind of call (10% of all output tokens). H1 compares "decompose into stated distributions and simulate" with "reason freely, then state quantiles".
+- **The model may have seen some of these questions.** 6.4% of its point estimates are within 1.2% of the dataset's answer (7.1% where the answer has three or more significant digits). Recall would help the direct method more than VMC.
+- **The answer key was cleaned by a language model** before any forecast existed (`docs/LABEL_AUDIT.md`).
+- **This is one implementation of the idea.** A version that could take a zero quantile would not have had the 13 failures. The comparison on questions both methods answered suggests that this would not change the verdict.
+
+The full report is `results/report_sonnet.md`. The run made 5,829 calls (2.68 million input and 3.06 million output tokens, about US$36 at list price) on 2026-11-29; the pilot before it made 40 calls for US$0.20.
+
 ## Status
 
 | part | state |
 |---|---|
-| Core library (distributions, safe formulas, copula, Sobol QMC, sensitivity, scoring, recalibration, cached backends) | built; 168 tests pass |
+| Core library (distributions, safe formulas, copula, Sobol QMC, sensitivity, scoring, recalibration, cached backends) | built; 169 tests pass |
 | Independent review of code, maths and design | done 2026-11-29; 29 findings, all addressed before any forecast (`docs/REVIEW.md`) |
 | Audit of the dataset's answer key | done in two stages; 436 of 867 items kept (`docs/LABEL_AUDIT.md`) |
 | Preregistered eval harness (9 methods, 8 contrasts) | built; plan amended before data collection (`eval/PREREGISTRATION.md`) |
 | Synthetic known-answer study and power analysis | run; results in `results/synthetic/` |
 | Pilot on three questions that are not in the dataset | run 2026-11-29: 40 calls, US$0.20, every method produced a forecast (`results/pilot_report.txt`) |
-| **Live LLM evaluation** | **not run yet** |
+| Live LLM evaluation | run 2026-11-29: 436 questions, 5,829 calls, analysed once as preregistered (`results/report_sonnet.md`) |
 
-Nothing here yet says whether VMC works on a real LLM. What is shown so far is that the measuring instrument works: it recovers effects that were deliberately planted, and it does not reward a method for failing.
+The synthetic study below shows that the measuring instrument works: it recovers effects that were deliberately planted, and it does not reward a method for failing. That is what makes the null result above informative.
 
 ## Quickstart
 
@@ -50,7 +83,17 @@ python eval/run_eval.py --fermi-dir ../fermi --backend anthropic:claude-sonnet-5
 python eval/analyze.py results/forecasts_sonnet.jsonl --fermi-dir ../fermi --report results/report_sonnet.md
 ```
 
-The run uses 110 calibration items and 326 test items at 13 calls per item: 5,668 calls, plus one more for each reply that comes back invalid. Re-running with the same cache file makes zero calls and reproduces every number (`--backend replay` reads the model name and settings from the cache).
+The run uses 110 calibration items and 326 test items at 13 calls per item: 5,668 calls, plus one more for each reply that comes back invalid (161 in the published run). Re-running with the same cache file makes zero calls and reproduces every number (`--backend replay` reads the model name and settings from the cache). `--max-cost-usd` stops a run once its calls have cost a set amount; the published run had a limit of US$45 and did not reach it.
+
+**Checking the published numbers without an API key.** The replies of the published run are in `results/cache_sonnet.jsonl`, so nothing has to be paid for again:
+
+```bash
+python eval/run_eval.py --fermi-dir ../fermi --backend replay --cache results/cache_sonnet.jsonl --out /tmp/forecasts.jsonl
+python scripts/compare_forecasts.py results/forecasts_sonnet.jsonl /tmp/forecasts.jsonl    # must say "identical": true
+python eval/analyze.py results/forecasts_sonnet.jsonl --fermi-dir ../fermi --report /tmp/report.md
+python scripts/recheck_h1.py --fermi-dir ../fermi      # H1 recomputed by a second implementation that shares no code with analyze.py
+python scripts/reply_stats.py results/cache_sonnet.jsonl   # hidden thinking and visible working, by kind of call
+```
 
 **Half price through batches.** The same requests can go through the Message Batches API, which answers within a day instead of at once and bills every token at half price:
 
@@ -62,7 +105,7 @@ python eval/batch.py fetch  --cache results/cache_sonnet.jsonl --wait           
 python eval/run_eval.py --fermi-dir ../fermi --backend replay --cache results/cache_sonnet.jsonl --out results/forecasts_sonnet.jsonl
 ```
 
-The request bodies come from the same function as direct calls and the answers land in the same cache, so the forecasts do not depend on the route; a test checks that the two routes give identical forecast rows. The batch tool refuses to submit while an earlier batch has not been fetched, so the same requests cannot be paid for twice by accident. The cache holds replies and prompt hashes, not prompts, and the forecast file holds item ids, not questions or answers, so both can be published. One more step is needed first, because a model often restates the question before it answers: `scripts/redact_cache.py` replaces any passage that repeats six or more consecutive words of a dataset question with `[...]`. It edits only the free text around an answer and the description strings inside it, never a name, a number or a formula, and it refuses to write its output unless every reply still parses to the same answer. `scripts/compare_forecasts.py` then confirms that the forecasts rebuilt from the redacted cache equal the ones from the raw run. The dataset itself ships without a license file and is not copied here; question text and answers are read from your own clone.
+The request bodies come from the same function as direct calls and the answers land in the same cache, so the forecasts do not depend on the route; a test checks that the two routes give identical forecast rows. The batch tool refuses to submit while an earlier batch has not been fetched, so the same requests cannot be paid for twice by accident. The cache holds replies and prompt hashes, not prompts, and the forecast file holds item ids, not questions or answers, so both can be published. One more step is needed first, because a model often restates the question before it answers: `scripts/redact_cache.py` replaces any passage that repeats six or more consecutive words of a dataset question with `[...]`. It edits only the free text around an answer and the description strings inside it, never a name, a number or a formula, and it refuses to write its output unless every reply still parses to the same answer. `scripts/compare_forecasts.py` then confirms that the forecasts rebuilt from the redacted cache equal the ones from the raw run. In the published run 250 of the 5,829 replies had such a passage replaced, and the forecasts are identical before and after. The raw replies are not published. The dataset itself ships without a license file and is not copied here; question text and answers are read from your own clone. (One six-word phrase of a dataset question, "what is the total mass of", also occurs in a pilot question that was written for this repository.)
 
 For a contamination-resistant check, write questions whose answers you can verify but which postdate the model's training cutoff. Put them in a JSON list of `{question, answer, unit}`, pass it with `--holdout`, and analyze it with `--split holdout`.
 
@@ -109,13 +152,15 @@ Four points:
 
 Limits of this study: the simulated forecaster is lognormal with one constant overconfidence factor, so the two-parameter recalibration is exactly the right fix for it. A real model's miscalibration varies by item. Ensembles come out slightly worse than single runs here (H4 = +0.006 [+0.001, +0.010] in scenario A) because the simulator's extra samples add noise without adding information; a real model may behave differently.
 
-## How to read the live result
+## How the result is read
+
+These rules were written before the run.
 
 - The verdict comes from one interval: H1, the mean CRPS difference between VMC and direct elicitation after recalibrating both, over all 326 test items. Entirely below 0: VMC works. Entirely above: it is worse. Otherwise: no difference detected.
 - The report repeats H1 four other ways (complete case, items both methods answered, piecewise tails on both sides, without the doubtful answers). If any disagrees, the result is "not robust".
 - **A failed forecast is expensive.** The fallback costs about 2.7 CRPS units per item, against about 0.35 for an ordinary forecast, so a method that fails a few percent more often can lose on that alone. The reading "items where both methods answered" shows the comparison with failures set aside. If the two disagree, quote both.
 - H6 separates the two things VMC does. If VMC wins on H1 but not on H6, the gain comes from making the model decompose, not from the simulation.
-- **The direct baseline is not a gut answer.** In the pilot `claude-sonnet-5-5` used no private reasoning (0 thinking tokens), but it wrote a few sentences of working before every direct answer, often a small decomposition of its own, although it is asked for JSON only. H1 therefore compares "decompose into stated distributions and simulate" with "reason freely, then state quantiles directly".
+- **The direct baseline is not a gut answer.** In the pilot `claude-sonnet-5-5` used no private reasoning (0 thinking tokens), but it wrote a few sentences of working before every direct answer, often a small decomposition of its own, although it is asked for JSON only. In the main run it did the same in 91% of the direct-quantile replies and also used some hidden thinking (8% to 20% of calls). H1 therefore compares "decompose into stated distributions and simulate" with "reason freely, then state quantiles directly".
 - **Most questions are shallow.** 231 of the 326 test items have only two annotated facts, so there is little for a simulation to combine.
 - **Contamination cuts one way.** The dataset has been public since 2021. A recalled answer helps direct elicitation more than VMC, so a null or negative result has that as an alternative explanation. The report includes a probe for it.
 - **One model, one dataset.** Whatever comes out holds for this model on these questions.
@@ -137,10 +182,11 @@ Limits of this study: the simulated forecaster is lognormal with one constant ov
 ```
 vmc/            library: quantiles, formula, sampling, model, engine, scoring, recalibrate, backends, prompts, elicit, cli
 eval/           run_eval.py, analyze.py, pilot.py, batch.py (half-price route), PREREGISTRATION.md
-scripts/        audit_fermi.py (stage 1), freeze_items.py, synthetic_study.py, redact_cache.py, compare_forecasts.py
+scripts/        audit_fermi.py (stage 1), freeze_items.py, synthetic_study.py, redact_cache.py, compare_forecasts.py,
+                recheck_h1.py, reply_stats.py
 tests/          analytic, hand-computed and synthetic-truth tests
 data/           fermi_audit.json, label_audit_stage2.json, frozen_items.json (ids, flags and reasons; no question text)
-results/        synthetic study reports and summary
+results/        report_sonnet.md (the result), forecasts and replies of the main run, the pilot, the synthetic study
 docs/           REVIEW.md (independent review), LABEL_AUDIT.md, TASK_PROMPT.md
 REVIEW_PROMPT.md  the prompt the review answered
 ```
