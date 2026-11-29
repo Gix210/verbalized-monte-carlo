@@ -189,7 +189,12 @@ data/           fermi_audit.json, label_audit_stage2.json, frozen_items.json (id
 results/        report_sonnet.md (the result), forecasts and replies of the main run, the pilot, the synthetic study
 docs/           REVIEW.md (independent review), LABEL_AUDIT.md, TASK_PROMPT.md
 REVIEW_PROMPT.md  the prompt the review answered
+LICENSE         MIT
 ```
+
+## License
+
+MIT, see `LICENSE`. It covers what is in this repository. The Fermi dataset is not part of it: get the questions and answers from [allenai/fermi](https://github.com/allenai/fermi), which ships without a license file.
 
 ## References
 
