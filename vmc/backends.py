@@ -5,6 +5,9 @@ temperature, sample_index). Re-running an experiment with the same cache file
 makes zero API calls and reproduces results bit for bit. Ship the cache with
 results. The cache stores replies and a hash of each prompt, never the prompt
 text, so it can be published without redistributing the questions.
+
+The Anthropic key is read from VMC_API_KEY, or from the SDK's usual places if
+that is not set. It is never written to the cache, a log or a result file.
 """
 from __future__ import annotations
 
@@ -21,6 +24,29 @@ class Backend(Protocol):
     name: str
 
     def complete(self, system: str, prompt: str, temperature: float, sample_index: int = 0) -> str: ...
+
+
+API_KEY_ENV = "VMC_API_KEY"
+
+
+def _api_key() -> str | None:
+    """The key from VMC_API_KEY, with stray spaces and quotes removed. A
+    variable of its own keeps the experiment's key apart from whatever
+    ANTHROPIC_API_KEY means to other tools on the same machine. When it is
+    not set, the SDK's own lookup applies (ANTHROPIC_API_KEY and so on)."""
+    return os.environ.get(API_KEY_ENV, "").strip().strip("'\"").strip() or None
+
+
+def _error_code(e) -> str | None:
+    """`error.details.error_code` of an API error, if it has one."""
+    try:
+        return e.body["error"]["details"]["error_code"]
+    except Exception:
+        return None
+
+
+def prompt_hash(prompt: str) -> str:
+    return hashlib.sha256(prompt.encode()).hexdigest()[:12]
 
 
 class AnthropicBackend:
@@ -46,7 +72,8 @@ class AnthropicBackend:
                  max_attempts: int = 20):
         import anthropic  # optional dependency
 
-        self.client = anthropic.Anthropic()
+        key = _api_key()
+        self.client = anthropic.Anthropic(api_key=key) if key else anthropic.Anthropic()
         self.model, self.max_tokens, self.effort = model, max_tokens, effort
         self.max_attempts = max_attempts
         self.name = f"anthropic:{model}"
@@ -54,20 +81,45 @@ class AnthropicBackend:
         self.config_key = f"max_tokens={max_tokens};thinking=api-default;effort={effort or 'api-default'}"
         self.sdk_version = anthropic.__version__
 
+    def request_params(self, system: str, prompt: str) -> dict:
+        """The request body. A direct call and a batch entry are built from
+        this one function, so the two routes cannot drift apart."""
+        kw = {"model": self.model, "max_tokens": self.max_tokens, "system": system,
+              "messages": [{"role": "user", "content": prompt}]}
+        if self.effort:
+            kw["output_config"] = {"effort": self.effort}
+        return kw
+
+    def read_message(self, msg) -> tuple[str, dict]:
+        """The reply text (text blocks only, thinking blocks are skipped) and
+        what is only known afterwards: served model, stop reason, tokens."""
+        text = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text")
+        usage = getattr(msg, "usage", None)
+        meta = {"served_model": getattr(msg, "model", None), "stop_reason": getattr(msg, "stop_reason", None),
+                "input_tokens": getattr(usage, "input_tokens", None), "output_tokens": getattr(usage, "output_tokens", None),
+                "sdk": self.sdk_version}
+        thinking = getattr(getattr(usage, "output_tokens_details", None), "thinking_tokens", None)
+        if thinking is not None:
+            meta["thinking_tokens"] = thinking
+        if getattr(usage, "service_tier", None):
+            meta["service_tier"] = usage.service_tier
+        return text, meta
+
     def _create(self, system, prompt):
         """One request. Rate limits, server errors and dropped connections are
         waited out (on top of the SDK's own retries), because a run is several
         thousand calls and one transient error should not end it. Errors that
-        a retry cannot fix (bad request, authentication, unknown model) raise."""
+        a retry cannot fix (bad request, authentication, unknown model, the
+        monthly spend cap) raise."""
         import anthropic
 
-        kw = {"output_config": {"effort": self.effort}} if self.effort else {}
         delay = 2.0
         for attempt in range(self.max_attempts):
             try:
-                return self.client.messages.create(model=self.model, max_tokens=self.max_tokens, system=system,
-                                                   messages=[{"role": "user", "content": prompt}], **kw)
+                return self.client.messages.create(**self.request_params(system, prompt))
             except anthropic.RateLimitError as e:
+                if _error_code(e) == "enforced_spend_limit_reached":
+                    raise  # the account's monthly cap: waiting does not help
                 last, wait = e, float(e.response.headers.get("retry-after", delay))
             except anthropic.APIStatusError as e:
                 if e.status_code < 500:
@@ -81,12 +133,9 @@ class AnthropicBackend:
             delay = min(delay * 2, 60.0)
 
     def complete_with_meta(self, system, prompt, temperature, sample_index=0):
-        msg = self._create(system, prompt)
-        text = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text")
-        usage = getattr(msg, "usage", None)
-        meta = {"served_model": getattr(msg, "model", None), "stop_reason": getattr(msg, "stop_reason", None),
-                "input_tokens": getattr(usage, "input_tokens", None), "output_tokens": getattr(usage, "output_tokens", None),
-                "sdk": self.sdk_version}
+        t0 = time.monotonic()
+        text, meta = self.read_message(self._create(system, prompt))
+        meta["seconds"] = round(time.monotonic() - t0, 1)
         return text, meta
 
     def complete(self, system, prompt, temperature, sample_index=0):
@@ -193,19 +242,41 @@ class CachedBackend:
                 out, meta = self.inner.complete(system, prompt, temperature, sample_index), {}
             with self._lock:
                 self.misses += 1
-                self._mem[k], self._meta[k] = out, meta
-                self.path.parent.mkdir(parents=True, exist_ok=True)
-                with self.path.open("a") as f:
-                    f.write(json.dumps({"key": k, "backend": self.name, "config_key": self.config_key,
-                                        "temperature": temperature, "sample_index": sample_index,
-                                        "prompt_sha": hashlib.sha256(prompt.encode()).hexdigest()[:12],
-                                        "ts": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-                                        "meta": meta, "response": out}) + "\n")
+                self._write(k, temperature, sample_index, prompt_hash(prompt), out, meta)
             return out
         finally:
             with self._lock:
                 self._inflight.pop(k, None)
             mine.set()
+
+    def _write(self, k, temperature, sample_index, prompt_sha, out, meta):
+        """Append one record. The caller holds the lock."""
+        self._mem[k], self._meta[k] = out, meta
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        with self.path.open("a") as f:
+            f.write(json.dumps({"key": k, "backend": self.name, "config_key": self.config_key,
+                                "temperature": temperature, "sample_index": sample_index, "prompt_sha": prompt_sha,
+                                "ts": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+                                "meta": meta, "response": out}) + "\n")
+
+    def peek(self, key: str) -> str | None:
+        """The cached reply for a key, or None. Makes no call."""
+        with self._lock:
+            return self._mem.get(key)
+
+    def meta_of(self, key: str) -> dict:
+        with self._lock:
+            return dict(self._meta.get(key) or {})
+
+    def put_record(self, key, temperature, sample_index, prompt_sha, response, meta) -> bool:
+        """Store a reply that was fetched outside `complete` (a batch result).
+        The first reply stored for a key is the one that counts: if the key is
+        already there nothing is written and False is returned."""
+        with self._lock:
+            if key in self._mem:
+                return False
+            self._write(key, temperature, sample_index, prompt_sha, response, meta)
+            return True
 
     def served_models(self) -> dict[str, int]:
         """How many cached replies each served model id produced."""
@@ -216,14 +287,54 @@ class CachedBackend:
         return out
 
     def usage(self) -> dict:
-        """Token totals and stop reasons over every cached reply."""
+        """Token totals and stop reasons over every cached reply. Replies that
+        came through the batch route are also totalled on their own, because
+        they are billed at half price."""
         tot = {"calls": len(self._meta), "input_tokens": 0, "output_tokens": 0, "stop_reasons": {}}
+        batch = {"calls": 0, "input_tokens": 0, "output_tokens": 0}
         for m in self._meta.values():
             tot["input_tokens"] += m.get("input_tokens") or 0
             tot["output_tokens"] += m.get("output_tokens") or 0
             sr = str(m.get("stop_reason"))
             tot["stop_reasons"][sr] = tot["stop_reasons"].get(sr, 0) + 1
+            if m.get("via") == "batch":
+                batch["calls"] += 1
+                batch["input_tokens"] += m.get("input_tokens") or 0
+                batch["output_tokens"] += m.get("output_tokens") or 0
+        if batch["calls"]:
+            tot["batch"] = batch
         return tot
+
+
+class PendingCollector:
+    """Stands in for the API while a batch is being planned. A reply that is
+    already in the cache is returned as it is. Any other request is written
+    down and answered with an empty reply, so the pipeline runs to its end and
+    every request it still needs is known. Nothing is sent.
+
+    An empty reply is invalid, so the pipeline asks at once for the follow-up
+    attempt (cache index + 1, see `elicit._elicit`). That follow-up is not due
+    yet: it may only be sent once the first attempt has really come back
+    invalid. A request is therefore left out while the request one index below
+    it is itself waiting for an answer."""
+
+    def __init__(self, cached: CachedBackend):
+        self.cached = cached
+        self.name, self.config_key = cached.name, cached.config_key
+        self.temperature_supported = cached.temperature_supported
+        self.pending: dict[str, dict] = {}
+        self._lock = threading.Lock()
+
+    def complete(self, system, prompt, temperature, sample_index=0):
+        k = self.cached.key(system, prompt, temperature, sample_index)
+        hit = self.cached.peek(k)
+        if hit is not None:
+            return hit
+        with self._lock:
+            if self.cached.key(system, prompt, temperature, sample_index - 1) not in self.pending:
+                self.pending.setdefault(k, {"system": system, "prompt": prompt, "temperature": temperature,
+                                            "sample_index": sample_index})
+        return ""
 
 
 class ScriptedBackend:

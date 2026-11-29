@@ -29,6 +29,7 @@ Prior work sets the bar. On Fermi-style problems, LLM intervals are badly overco
 - Thinking and effort are left at the API defaults, which for this model are adaptive thinking at effort `high`. **The model therefore reasons privately before every answer, including the direct ones.** `max_tokens` is 16,000 so that thinking cannot cut a reply short.
 - No fallback to another model. A refusal is a failed forecast.
 - The served model id, stop reason and token counts are stored with every reply. A change of served model id during the run is reported.
+- Route: a request is sent either directly or through the Message Batches API (`eval/batch.py`). Both routes use the same model and the same request body, built by one function. A batch is answered within a day instead of at once and is billed at half price. Every stored reply records its route. With batches, the one fresh attempt after an invalid reply goes out in a second round, after the first replies are in.
 
 ## Pilot
 
@@ -130,5 +131,6 @@ A 20% accuracy gain will almost always be detected. A 10% gain will be detected 
 | A10 | H1 reported under five readings with a robustness flag; verdict printed by a fixed rule; sign test and median added as descriptions. | The first version never recomputed H1 with piecewise tails, although the README said the tail choice was checked. |
 | A11 | Power section replaced. | The earlier figures came from 40 replicates of a different sample size and did not reproduce from the committed code. There was no false-positive estimate. |
 | A12 | Contamination probe split by how round the stated answer is. | Round answers match by chance. |
+| A13 | The main run may be sent through the Message Batches API. | Half the price for the same requests, and the answers are kept on the provider's side for 29 days, so a lost machine does not lose paid work. Requests are independent, so the order in which they are answered does not matter. Added before any forecast and before the pilot. |
 
 Unchanged: the question, the nine methods, the prompts, the model, the metric, the eight contrasts, the Holm family, the bootstrap, and the decision rule's threshold.

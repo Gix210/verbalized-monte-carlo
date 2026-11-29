@@ -8,7 +8,7 @@ This repo treats VMC as a hypothesis to test rather than a product to ship. The 
 
 | part | state |
 |---|---|
-| Core library (distributions, safe formulas, copula, Sobol QMC, sensitivity, scoring, recalibration, cached backends) | built; 136 tests pass |
+| Core library (distributions, safe formulas, copula, Sobol QMC, sensitivity, scoring, recalibration, cached backends) | built; 146 tests pass |
 | Independent review of code, maths and design | done 2026-11-29; 29 findings, all addressed before any forecast (`docs/REVIEW.md`) |
 | Audit of the dataset's answer key | done in two stages; 436 of 867 items kept (`docs/LABEL_AUDIT.md`) |
 | Preregistered eval harness (9 methods, 8 contrasts) | built; plan amended before data collection (`eval/PREREGISTRATION.md`) |
@@ -26,9 +26,11 @@ pytest -q
 # simulate a hand-written model, no LLM
 vmc run-model examples/piano_tuners.json
 
-# one question with an LLM (needs ANTHROPIC_API_KEY); every call is cached
+# one question with an LLM (needs an API key, see below); every call is cached
 vmc ask "How many litres of coffee are drunk in Montreal per day?" --unit L --compare-direct
 ```
+
+The Anthropic key is read from the environment variable `VMC_API_KEY`. If that is not set, the SDK's usual lookup applies (`ANTHROPIC_API_KEY`). The key is never written to the cache, the logs or any result file.
 
 Use `pip install -e`. A plain `pip install .` copies the package, and the tests then run against the copy instead of the files you edit.
 
@@ -47,7 +49,19 @@ python eval/run_eval.py --fermi-dir ../fermi --backend anthropic:claude-sonnet-5
 python eval/analyze.py results/forecasts_sonnet.jsonl --fermi-dir ../fermi --report results/report_sonnet.md
 ```
 
-The run uses 110 calibration items and 326 test items at 13 calls per item: 5,668 calls, plus one more for each reply that comes back invalid. Re-running with the same cache file makes zero calls and reproduces every number (`--backend replay` reads the model name and settings from the cache). The cache holds replies and prompt hashes, not prompts, and the forecast file holds item ids, not questions or answers, so both can be published. The dataset itself ships without a license file and is not copied here; question text and answers are read from your own clone.
+The run uses 110 calibration items and 326 test items at 13 calls per item: 5,668 calls, plus one more for each reply that comes back invalid. Re-running with the same cache file makes zero calls and reproduces every number (`--backend replay` reads the model name and settings from the cache).
+
+**Half price through batches.** The same requests can go through the Message Batches API, which answers within a day instead of at once and bills every token at half price:
+
+```bash
+python eval/batch.py plan   --fermi-dir ../fermi --cache results/cache_sonnet.jsonl        # counts the requests, sends nothing
+python eval/batch.py submit --fermi-dir ../fermi --cache results/cache_sonnet.jsonl --yes
+python eval/batch.py fetch  --cache results/cache_sonnet.jsonl --wait                      # stores the answers in the cache
+# repeat submit and fetch until plan says nothing is left (round 2 holds the second attempts), then:
+python eval/run_eval.py --fermi-dir ../fermi --backend replay --cache results/cache_sonnet.jsonl --out results/forecasts_sonnet.jsonl
+```
+
+The request bodies come from the same function as direct calls and the answers land in the same cache, so the forecasts do not depend on the route; a test checks that the two routes give identical forecast rows. The batch tool refuses to submit while an earlier batch has not been fetched, so the same requests cannot be paid for twice by accident. The cache holds replies and prompt hashes, not prompts, and the forecast file holds item ids, not questions or answers, so both can be published. The dataset itself ships without a license file and is not copied here; question text and answers are read from your own clone.
 
 For a contamination-resistant check, write questions whose answers you can verify but which postdate the model's training cutoff. Put them in a JSON list of `{question, answer, unit}`, pass it with `--holdout`, and analyze it with `--split holdout`.
 
@@ -121,7 +135,7 @@ Limits of this study: the simulated forecaster is lognormal with one constant ov
 
 ```
 vmc/            library: quantiles, formula, sampling, model, engine, scoring, recalibrate, backends, prompts, elicit, cli
-eval/           run_eval.py, analyze.py, pilot.py, PREREGISTRATION.md
+eval/           run_eval.py, analyze.py, pilot.py, batch.py (half-price route), PREREGISTRATION.md
 scripts/        audit_fermi.py (stage 1), freeze_items.py, synthetic_study.py
 tests/          analytic, hand-computed and synthetic-truth tests
 data/           fermi_audit.json, label_audit_stage2.json, frozen_items.json (ids, flags and reasons; no question text)
