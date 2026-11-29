@@ -18,6 +18,8 @@ import argparse
 import json
 import statistics
 import sys
+import time
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -102,8 +104,12 @@ def main():
     a = ap.parse_args()
     be = Tally(make_backend(a.backend, a.cache))
     items = pilot_items([int(x) for x in a.only.split(",")] if a.only else None)
-    for item in items:
-        f = forecast_item(item, be, a.k)["forecasts"]
+    t0 = time.time()
+    with ThreadPoolExecutor(max_workers=len(items)) as ex:  # the questions side by side; calls within one stay in order
+        rows = list(ex.map(lambda it: forecast_item(it, be, a.k), items))
+    print(f"wall-clock time: {time.time() - t0:.0f} s")
+    for item, row in zip(items, rows):
+        f = row["forecasts"]
         print(item["id"], {m: ("ok" if f[m]["ok"] else "FAILED " + "; ".join(f[m].get("errors", []))[:90]) for m in METHODS})
         if f["vmc"]["ok"]:
             print("   formula:", f["vmc"]["model"]["formula"], "| inputs:", len(f["vmc"]["model"]["variables"]),
