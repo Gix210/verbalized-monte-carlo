@@ -1,0 +1,36 @@
+wall-clock time: 1 s
+pilot:0 {'point': 'ok', 'dq': 'ok', 'dq_pw': 'ok', 'dq_ens': 'ok', 'vmc': 'ok', 'vmc_ind': 'ok', 'vmc_self': 'ok', 'vmc_pw': 'ok', 'vmc_ens': 'ok'}
+   formula: population * coffee_drinker_fraction * cups_per_drinker * litres_per_cup | inputs: 4 | median: 1.29e+06 | direct median: 1.2e+06
+pilot:1 {'point': 'ok', 'dq': 'ok', 'dq_pw': 'ok', 'dq_ens': 'ok', 'vmc': 'ok', 'vmc_ind': 'ok', 'vmc_self': 'ok', 'vmc_pw': 'ok', 'vmc_ens': 'ok'}
+   formula: population * per_capita_kg | inputs: 2 | median: 5.06e+08 | direct median: 3.7e+08
+pilot:2 {'point': 'ok', 'dq': 'ok', 'dq_pw': 'ok', 'dq_ens': 'ok', 'vmc': 'ok', 'vmc_ind': 'ok', 'vmc_self': 'ok', 'vmc_pw': 'ok', 'vmc_ens': 'ok'}
+   formula: lifespan_years * avg_heart_rate * minutes_per_year | inputs: 3 | median: 5.75e+08 | direct median: 5e+08
+{
+ "questions": 3,
+ "calls": 39,
+ "calls_per_question": 13.0,
+ "stop_reasons": {
+  "end_turn": 39
+ },
+ "served_models": {
+  "claude-sonnet-5-5": 39
+ },
+ "routes": {
+  "standard": 39
+ },
+ "input_tokens": 17389,
+ "output_tokens": 16570,
+ "pilot_cost_usd": 0.2,
+ "full_run": {
+  "items": 436,
+  "calls_without_repeats": 5668,
+  "projected_calls": 5668,
+  "projected_cost_usd_standard": 29.14,
+  "projected_cost_usd_batch": 14.57
+ },
+ "thinking_tokens": 0,
+ "seconds_per_call": {
+  "median": 3.1,
+  "max": 5.6
+ }
+}

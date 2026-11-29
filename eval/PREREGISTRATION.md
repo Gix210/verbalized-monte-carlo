@@ -26,7 +26,7 @@ Prior work sets the bar. On Fermi-style problems, LLM intervals are badly overco
 
 - Model `claude-sonnet-5-5` through the Anthropic Messages API, one user turn per call.
 - Sampling: the API no longer accepts a `temperature` argument (SDK 2.14, API version 2026-10-21). Every call is one draw at the model's default sampling. There is no "T=0".
-- Thinking and effort are left at the API defaults, which for this model are adaptive thinking at effort `high`. **The model therefore reasons privately before every answer, including the direct ones.** `max_tokens` is 16,000 so that thinking cannot cut a reply short.
+- Thinking and effort are left at the API defaults, which for this model are adaptive thinking at effort `high`. With adaptive thinking the model decides for itself whether to reason privately before it answers. `max_tokens` is 16,000 so that thinking cannot cut a reply short. **What the defaults did in the pilot:** no private reasoning at all (0 thinking tokens in 40 calls). The model reasoned in the open instead: every direct reply (3 point, 19 quantile) carried a few sentences of working before its JSON, although the system prompt asks for JSON only, and so did 6 of the 18 decomposition replies.
 - No fallback to another model. A refusal is a failed forecast.
 - The served model id, stop reason and token counts are stored with every reply. A change of served model id during the run is reported.
 - Route: a request is sent either directly or through the Message Batches API (`eval/batch.py`). Both routes use the same model and the same request body, built by one function. A batch is answered within a day instead of at once and is billed at half price. Every stored reply records its route. With batches, the one fresh attempt after an invalid reply goes out in a second round, after the first replies are in.
@@ -34,6 +34,8 @@ Prior work sets the bar. On Fermi-style problems, LLM intervals are badly overco
 ## Pilot
 
 Before the main run, `eval/pilot.py` sends the full set of 13 calls for three questions that are not in the dataset. It checks the API plumbing and measures tokens per item for the cost estimate. Nothing in it is scored against an answer and no evaluation item is touched. If the pilot shows a failure caused by the harness (a reply the parser should have read), the fix is made before the main run and listed under Deviations with its reason.
+
+**Pilot result (2026-11-29).** 40 calls: the 39 planned and one repeat. Every method produced a valid forecast for all three questions. All replies came from `claude-sonnet-5-5` and ended normally. 17,648 input and 16,888 output tokens, US$0.20. The replies are in `results/pilot_cache.jsonl`, the output as it was printed in `results/pilot_report.txt`. The one repeat was caused by the harness, not by the model; see Deviation D1. With D1 applied, the same stored replies give the same forecasts from 39 calls (`results/pilot_report_after_parser_fix.txt`).
 
 ## Methods (all prompts in `vmc/prompts.py`, version 2026-11-28.2, unchanged)
 
@@ -56,6 +58,8 @@ The single-versus-ensemble contrasts (H4, H5) compare 1 draw against a pool of 5
 ## What counts as a valid forecast
 
 A reply is invalid if it has no JSON object; if a set of quantiles is not exactly the 5/25/50/75/95 levels with finite numbers; if a value is at or below its stated lower bound (0 when omitted); if the formula does not parse, uses an undeclared name or calls a function with the wrong number of arguments; or if more than half of the simulated draws are not finite and positive. A point estimate must be finite and positive.
+
+If a reply holds more than one JSON object, the last one is the answer (Deviation D1).
 
 Two repairs are allowed and counted: quantile values listed out of order are sorted, and tied values are nudged apart by a factor of 1e-6.
 
@@ -96,7 +100,7 @@ H1 is also computed four other ways: complete case; items where both methods ans
 
 If H2 is significant and H1 is not, the conclusion is that VMC's raw calibration advantage is fully replicated by recalibrating direct elicitation.
 
-What H1 can and cannot say: because the model reasons privately before the direct answers too, H1 compares "decompose and simulate" with "think, then answer directly". It does not compare VMC with an answer given without reasoning.
+What H1 can and cannot say: the model reasons before the direct answers too. In the pilot it did so in plain text ahead of the JSON, often with a small decomposition of its own. H1 therefore compares "decompose into stated distributions and simulate" with "reason freely, then state quantiles directly". It does not compare VMC with an answer given without reasoning.
 
 ## Power (from `scripts/synthetic_study.py`, 400 replicates each, 110 calibration and 326 test items)
 
@@ -113,7 +117,12 @@ A 20% accuracy gain will almost always be detected. A 10% gain will be detected 
 
 ## Deviations
 
-(none yet)
+Changes made after the pilot. Both were made on 2026-11-29, before any forecast for an evaluation item existed, and both come from pilot questions that are not in the dataset.
+
+| # | change | reason |
+|---|---|---|
+| D1 | The parser takes the last JSON object in a reply. Before, it took everything from the first `{` to the last `}` and rejected the reply if that was not one JSON document. | One pilot reply (direct quantiles) gave its answer, noticed that its 25th percentile was above its median, wrote "Correction" and gave the answer again. The parser saw two objects, rejected the reply and spent a second call. The reply had a JSON object, so by the rule above it was valid, and the answer the model ended on was plain to read. Left alone, this would turn self-corrected answers into failed forecasts for a reason unrelated to forecast quality, in whichever method corrects itself more often. Every reply the old parser read is read exactly as before (checked on all 40 pilot replies, `tests/test_pilot_findings.py`). |
+| D2 | Wording only: the plan said the model "reasons privately before every answer". The settings did not change; the description did. | The pilot showed no private reasoning and open reasoning instead (see "Model and request settings"). How H1 is to be read was reworded to match. |
 
 ## Amendments of 2026-11-29 (before any forecast)
 

@@ -9,7 +9,6 @@ returned with ok=False and counted."""
 from __future__ import annotations
 
 import json
-import re
 
 import numpy as np
 from scipy.stats import norm
@@ -26,12 +25,26 @@ _MED = int(np.argmin(np.abs(GRID - 0.5)))
 _Z = norm.ppf(GRID)
 
 
+_DECODER = json.JSONDecoder()
+
+
 def extract_json(text: str) -> dict:
-    text = re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.M).strip()
-    start, end = text.find("{"), text.rfind("}")
-    if start < 0 or end <= start:
+    """The last JSON object in the reply. Models often write some reasoning
+    first, and now and then they give an answer, correct themselves and give
+    a second one; the last object is the answer they ended on. Text around the
+    objects, code fences and braces that are not JSON are skipped. A reply
+    that holds exactly one object is read as that object."""
+    last, i = None, text.find("{")
+    while i != -1:
+        try:
+            last, end = _DECODER.raw_decode(text, i)
+        except ValueError:
+            i = text.find("{", i + 1)
+        else:
+            i = text.find("{", end)
+    if last is None:
         raise ValueError("no JSON object in reply")
-    return json.loads(text[start:end + 1])
+    return last
 
 
 def _elicit(backend: Backend, prompt: str, temperature: float, sample_index: int, retries: int, build) -> dict:

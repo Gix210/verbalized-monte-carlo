@@ -8,11 +8,12 @@ This repo treats VMC as a hypothesis to test rather than a product to ship. The 
 
 | part | state |
 |---|---|
-| Core library (distributions, safe formulas, copula, Sobol QMC, sensitivity, scoring, recalibration, cached backends) | built; 146 tests pass |
+| Core library (distributions, safe formulas, copula, Sobol QMC, sensitivity, scoring, recalibration, cached backends) | built; 156 tests pass |
 | Independent review of code, maths and design | done 2026-11-29; 29 findings, all addressed before any forecast (`docs/REVIEW.md`) |
 | Audit of the dataset's answer key | done in two stages; 436 of 867 items kept (`docs/LABEL_AUDIT.md`) |
 | Preregistered eval harness (9 methods, 8 contrasts) | built; plan amended before data collection (`eval/PREREGISTRATION.md`) |
 | Synthetic known-answer study and power analysis | run; results in `results/synthetic/` |
+| Pilot on three questions that are not in the dataset | run 2026-11-29: 40 calls, US$0.20, every method produced a forecast (`results/pilot_report.txt`) |
 | **Live LLM evaluation** | **not run yet** |
 
 Nothing here yet says whether VMC works on a real LLM. What is shown so far is that the measuring instrument works: it recovers effects that were deliberately planted, and it does not reward a method for failing.
@@ -114,7 +115,7 @@ Limits of this study: the simulated forecaster is lognormal with one constant ov
 - The report repeats H1 four other ways (complete case, items both methods answered, piecewise tails on both sides, without the doubtful answers). If any disagrees, the result is "not robust".
 - **A failed forecast is expensive.** The fallback costs about 2.7 CRPS units per item, against about 0.35 for an ordinary forecast, so a method that fails a few percent more often can lose on that alone. The reading "items where both methods answered" shows the comparison with failures set aside. If the two disagree, quote both.
 - H6 separates the two things VMC does. If VMC wins on H1 but not on H6, the gain comes from making the model decompose, not from the simulation.
-- **The direct baseline is not a gut answer.** `claude-sonnet-5-5` reasons privately before every reply by default, including the direct ones. H1 therefore compares "decompose and simulate" with "think, then answer directly".
+- **The direct baseline is not a gut answer.** In the pilot `claude-sonnet-5-5` used no private reasoning (0 thinking tokens), but it wrote a few sentences of working before every direct answer, often a small decomposition of its own, although it is asked for JSON only. H1 therefore compares "decompose into stated distributions and simulate" with "reason freely, then state quantiles directly".
 - **Most questions are shallow.** 231 of the 326 test items have only two annotated facts, so there is little for a simulation to combine.
 - **Contamination cuts one way.** The dataset has been public since 2021. A recalled answer helps direct elicitation more than VMC, so a null or negative result has that as an alternative explanation. The report includes a probe for it.
 - **One model, one dataset.** Whatever comes out holds for this model on these questions.
