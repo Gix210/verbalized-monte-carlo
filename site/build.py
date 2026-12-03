@@ -6,15 +6,15 @@
 The page is the README rendered to HTML, with a title, description and
 structured data for search engines. Relative links in the README point to
 the files on GitHub, and code spans that name a file or folder in the
-repository become links to it. If GOOGLE_SITE_VERIFICATION is set, its value
-goes into the google-site-verification meta tag for Search Console.
+repository become links to it. SEARCH_CONSOLE_TOKEN goes into the
+google-site-verification meta tag that verifies the site in Google Search
+Console (HTML tag method).
 """
 
 import argparse
 import datetime
 import html
 import json
-import os
 import re
 import shutil
 import string
@@ -36,6 +36,7 @@ DESCRIPTION = (
     "Fermi problem and combines them by quasi-Monte Carlo simulation, tested "
     "against direct elicitation on 326 questions."
 )
+SEARCH_CONSOLE_TOKEN = "5uiqyTIB_Rf-mmb8pGDE_n4cJMwXLvgEcVJN7sgrO6k"
 
 
 def author_from_license():
@@ -127,9 +128,9 @@ def build(out):
     if author:
         data["author"] = {"@type": "Person", "name": author, "url": f"https://github.com/{REPO.split('/')[0]}"}
 
-    token = os.environ.get("GOOGLE_SITE_VERIFICATION", "").strip()
+    token = SEARCH_CONSOLE_TOKEN.strip()
     if token and not re.fullmatch(r"[\w-]+", token):
-        raise SystemExit("GOOGLE_SITE_VERIFICATION should be the content value only, e.g. AbC123-xyz")
+        raise SystemExit("SEARCH_CONSOLE_TOKEN should be the content value only, e.g. AbC123-xyz")
     verification = f'<meta name="google-site-verification" content="{token}">\n' if token else ""
 
     page = string.Template((HERE / "template.html").read_text(encoding="utf-8")).substitute(
