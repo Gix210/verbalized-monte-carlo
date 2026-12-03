@@ -1,7 +1,5 @@
 # Publishes README.md as https://gix210.github.io/verbalized-monte-carlo/
 # One-time setup: Settings > Pages > Build and deployment > Source: GitHub Actions.
-# For Google Search Console, put the content value of its HTML tag in the
-# repository variable GOOGLE_SITE_VERIFICATION and run this workflow again.
 name: Pages
 
 on:
@@ -33,8 +31,6 @@ jobs:
           python-version: "3.12"
       - run: pip install "markdown==3.7"
       - run: python site/build.py --out _site
-        env:
-          GOOGLE_SITE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION }}
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
